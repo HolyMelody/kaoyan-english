@@ -88,7 +88,7 @@ q.addEventListener('input',run); st.addEventListener('change',run);
 /* ---- 服务模式下把本地 file:// 链接改走 /ky/（否则浏览器会拦 http→file 跳转） ---- */
 (function(){
  if(location.protocol!=='http:') return;
- var ROOT='file:///C:/Users/xyh/Desktop/考研/';
+ var ROOT='file:///E:/考研/';
  var links=document.querySelectorAll('a[href^="file:///"]');
  for(var i=0;i<links.length;i++){
   var raw=links[i].getAttribute('href'), dec=decodeURI(raw);
