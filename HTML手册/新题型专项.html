@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考研英语一 · 新题型专项（22 年题型轮换）</title>
+<style>
+:root{--bg:#eef2f5;--ink:#132431;--sub:#51667a;--line:#d8e3ea;--brand:#1d5fae;--brand-d:#14497f;--deep:#0d2e44;--accent:#c0392b;--ok:#0b7d78}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 system-ui,-apple-system,"Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px 90px}
+.hero{background:linear-gradient(135deg,#0c2c42 0%,#14497f 55%,#1d5fae 100%);color:#fff;padding:44px 0 38px}
+.hero .wrap{padding-bottom:0}
+.crumb{font-size:14px;letter-spacing:.18em;opacity:.72;margin-bottom:12px;font-weight:600}
+.hero h1{margin:0 0 12px;font-size:36px;font-weight:800}
+.hero p{margin:0;max-width:880px;font-size:17px;opacity:.92}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stats span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:6px 15px;font-size:14px}
+.stats b{font-size:16px}
+.toc{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.toc .in{max-width:1080px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px 24px;scrollbar-width:none}
+.toc a{flex:0 0 auto;text-decoration:none;color:#2d4557;font-size:14px;font-weight:700;padding:8px 12px;border-radius:999px;background:#f1f5f8;white-space:nowrap}
+.toc a:hover{background:#dce9f5;color:var(--brand-d)}
+section{margin-top:52px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.sec-head h2{margin:0;font-size:26px;color:var(--deep)}
+.sec-head small{color:var(--sub);font-size:14.5px}
+h3{font-size:19px;color:#1d3a5c;margin:30px 0 8px}
+h4{font-size:16.5px;color:#24466e;margin:20px 0 4px}
+p{margin:8px 0}
+.lead{font-size:16px;color:#3c5064}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(16,52,82,.05)}
+th{background:#0d2e44;color:#fff;font-weight:600;padding:9px 10px;text-align:left;font-size:13.5px;white-space:nowrap}
+td{padding:8px 10px;border-bottom:1px solid #eef1f5;vertical-align:top}
+tr:last-child td{border-bottom:0}
+.note{background:#fff8ec;border:1px solid #f0dcb0;border-radius:12px;padding:13px 22px;font-size:14.5px;color:#6b5a37;line-height:1.85;margin:16px 0}
+.tip{background:#eef6f4;border:1px solid #c4ddd7;border-radius:12px;padding:13px 22px;font-size:14.5px;color:#0d5c55;line-height:1.85;margin:16px 0}
+.warn{background:#fdeeee;border:1px solid #f0c9c9;border-radius:12px;padding:13px 22px;font-size:14.5px;color:#8a2a20;line-height:1.85;margin:16px 0}
+.q{background:#fff;border:1px solid #dfe7ef;border-left:4px solid var(--brand);border-radius:10px;padding:13px 20px;font-size:15.5px;margin:14px 0;color:#1d3a5c}
+.q b{color:var(--brand-d)}
+.en{background:#0d2e44;color:#e8f0f8;border-radius:10px;padding:16px 20px;font-family:Georgia,"Times New Roman",serif;font-size:15.5px;line-height:1.75;white-space:pre-wrap;margin:12px 0}
+.zh{background:#f4f8fb;border-left:3px solid #9db8d4;border-radius:0 10px 10px 0;padding:12px 18px;font-size:14.5px;color:#41566e;margin:10px 0;line-height:1.8}
+.score{background:#f0f7f4;border:1px solid #c2ddd4;border-radius:10px;padding:12px 18px;font-size:14.5px;color:#14524a;margin:12px 0;line-height:1.8}
+.score b{color:#0b7d78}
+.kw{color:var(--brand-d);font-weight:700}
+.chart{background:#fff;border:1px solid #e0e7ee;border-radius:14px;padding:20px 24px;margin:18px 0}
+.chart h4{margin-top:0}
+.barrow{display:flex;align-items:center;gap:12px;margin:9px 0;font-size:14px}
+.barrow .lab{flex:0 0 190px;text-align:right;color:#33475c;font-weight:600}
+.barrow .track{flex:1;background:#eef1f5;border-radius:6px;height:26px;position:relative;overflow:hidden}
+.barrow .fill{height:100%;border-radius:6px;background:linear-gradient(90deg,#1d5fae,#3d7fc4);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff;font-size:12.5px;font-weight:700}
+.barrow .val{flex:0 0 80px;font-size:13px;color:var(--sub)}
+.stack{display:flex;height:44px;border-radius:10px;overflow:hidden;margin:14px 0;font-size:13.5px;font-weight:700;color:#fff}
+.stack div{display:flex;align-items:center;justify-content:center;min-width:0}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:#41566e;margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.cell{border:1px solid #dfe7ef;text-align:center;font-size:13px;padding:7px 4px;font-weight:600}
+.cell small{display:block;font-weight:400;font-size:11px;opacity:.85}
+.t-notice{background:#fdeaea;color:#8a2a20}
+.t-letter{background:#e3f0fb;color:#14497f}
+.t-notice2{background:#f3e8fd;color:#6b21a8}
+.t-bar{background:#e0f2f1;color:#0b7d78}
+.t-pie{background:#fff3e0;color:#a8641a}
+.t-table{background:#e8f5e9;color:#2e7d32}
+.t-mixed{background:#fce4ec;color:#ad1457}
+.t-pic{background:#ede7f6;color:#5e35b1}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:16px 0}
+.step{background:#fff;border:1px solid #e0e7ee;border-radius:12px;padding:14px 16px}
+.step .n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--deep);color:#fff;align-items:center;justify-content:center;font-size:13px;font-weight:700;margin-bottom:8px}
+.step p{margin:0;font-size:14px;color:#41566e;line-height:1.7}
+@media(max-width:720px){.wrap{padding:0 14px 60px}.hero h1{font-size:27px}.barrow .lab{flex-basis:120px}.barrow .val{flex-basis:64px}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+<div class="crumb">考研英语一 · 专项手册</div>
+<h1>新题型专项分析</h1>
+<p>Part B · 41–45 · 10 分。2005–2026 共 <b>22 年题型逐年核对</b>：四种题型轮换，段落排序近 3 年三连，七选五与标题题间歇出现，2024 首考观点匹配。</p>
+<div class="stats">
+<span>覆盖年份 <b>22 年</b></span><span>题型总数 <b>4 种</b></span><span>段落排序 <b>9 次 · 40.9%</b></span><span>七选五 <b>8 次 · 36.4%</b></span><span>段落标题 <b>4 次 · 18.2%</b></span><span>观点匹配 <b>1 次 · 4.5%</b></span>
+</div>
+</div></div>
+
+<div class="toc"><div class="in">
+<a href="#s1">题型频次</a><a href="#s2">22 年轮换表</a><a href="#s3">四题型详解</a><a href="#s4">共性衔接逻辑</a><a href="#s5">时间与训练</a>
+</div></div>
+
+<div class="wrap">
+
+<section id="s1">
+<div class="sec-head"><h2>① 题型频次统计（2005–2026）</h2><small>22 年逐年核对</small></div>
+
+<div class="chart">
+<h4>四题型出现次数</h4>
+<div class="barrow"><div class="lab">段落排序</div><div class="track"><div class="fill" style="width:100%">9 次 · 40.9%</div></div><div class="val">近 3 年三连</div></div>
+<div class="barrow"><div class="lab">七选五（句子填空）</div><div class="track"><div class="fill" style="width:89%;background:linear-gradient(90deg,#0b7d78,#12a3a3)">8 次 · 36.4%</div></div><div class="val">2021 后未考</div></div>
+<div class="barrow"><div class="lab">段落标题（小标题）</div><div class="track"><div class="fill" style="width:44%;background:linear-gradient(90deg,#a8641a,#c98a2e)">4 次 · 18.2%</div></div><div class="val">约 4 年一轮换</div></div>
+<div class="barrow"><div class="lab">观点/人物匹配</div><div class="track"><div class="fill" style="width:11%;background:linear-gradient(90deg,#6b21a8,#8b4fc9)">1 次 · 4.5%</div></div><div class="val">2024 首考</div></div>
+</div>
+
+<div class="warn"><b>趋势判断：</b>段落排序已连续 3 年（2023/2025/2026），且 2017–2019 也曾三连——<b>一旦进入排序周期往往连考 2–3 年，2027 大概率继续</b>。七选五虽 5 年未考，但与排序共用同一套"语篇衔接"能力，底层一通百通。段落标题约 4 年一轮换（2016→2020→2022 间隔缩短），需警惕回归。2024 新题型提示命题组在探索"评论—概括"匹配题。</div>
+</section>
+
+<section id="s2">
+<div class="sec-head"><h2>② 22 年题型轮换全记录</h2><small>2005–2026</small></div>
+
+<table>
+<tr><th>年份</th><th>题型</th><th>年份</th><th>题型</th><th>年份</th><th>题型</th></tr>
+<tr><td>2005</td><td class="cell t-bar">七选五</td><td>2012</td><td class="cell t-bar">七选五</td><td>2019</td><td class="cell t-pie">段落排序</td></tr>
+<tr><td>2006</td><td class="cell t-bar">七选五</td><td>2013</td><td class="cell t-bar">七选五</td><td>2020</td><td>段落标题</td></tr>
+<tr><td>2007</td><td>段落标题</td><td>2014</td><td class="cell t-pie">段落排序</td><td>2021</td><td class="cell t-bar">七选五</td></tr>
+<tr><td>2008</td><td class="cell t-bar">七选五</td><td>2015</td><td class="cell t-bar">七选五</td><td>2022</td><td>段落标题</td></tr>
+<tr><td>2009</td><td class="cell t-bar">七选五</td><td>2016</td><td>段落标题</td><td>2023</td><td class="cell t-pie">段落排序</td></tr>
+<tr><td>2010</td><td class="cell t-pie">段落排序</td><td>2017</td><td class="cell t-pie">段落排序</td><td>2024</td><td class="cell t-mixed">观点匹配</td></tr>
+<tr><td>2011</td><td class="cell t-pie">段落排序</td><td>2018</td><td class="cell t-pie">段落排序</td><td>2025–26</td><td class="cell t-pie">段落排序×2</td></tr>
+</table>
+<div class="legend"><span><i style="background:#e0f2f1"></i>七选五 8 次</span><span><i style="background:#fff3e0"></i>段落排序 9 次</span><span>段落标题 4 次</span><span><i style="background:#fce4ec"></i>观点匹配 1 次</span></div>
+</section>
+
+<section id="s3">
+<div class="sec-head"><h2>③ 四题型详解</h2><small>形式+方法+干扰项+真题例</small></div>
+
+<h3>题型 A：段落排序（9 次，当前最高频）</h3>
+<div class="q"><b>形式：</b>5–6 个段落打乱顺序（部分段落已给出位置作锚点），从 A–H 中选段落填入编号框，使全文连贯。</div>
+<div class="q"><b>真题例（2023 商队旅馆）：</b>A 段已排好末尾给出"150th anniversary of photographs"引出话题；E 段已排好讲 Jackson 照片作品；待排 B/C/D/F/G 段讲 caravanserais 定义、词源、功能、现状。</div>
+<div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+<div class="step"><div class="n">1</div><p><b>定首尾</b>：找"背景介绍型"段落做首段，"总结/展望型"段落做末段</p></div>
+<div class="step"><div class="n">2</div><p><b>抓衔接</b>：盯段首指代词(this/these/such/they)、逻辑词(however/therefore)、话题词复现</p></div>
+<div class="step"><div class="n">3</div><p><b>排除法</b>：明显谈另一话题的段落先排除，再逐空验证</p></div>
+<div class="step"><div class="n">4</div><p><b>验证</b>：排完通读一遍，每段首尾衔接是否自然</p></div>
+</div>
+<div class="warn"><b>干扰项特征：</b>排序题的"干扰段"通常<b>话题沾边但逻辑不接</b>——都谈同一主题，但细节承接不上前段。警惕"看起来都对"的段落。</div>
+
+<h3>题型 B：七选五（8 次，经典题型）</h3>
+<div class="q"><b>形式：</b>一篇 ~300 词文章中挖掉 5 个句子（段中或段尾），从 A–G 七个选项中选 5 个填入（2 个多余）。</div>
+<div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+<div class="step"><div class="n">1</div><p><b>先读全文</b>（不急着做题），把握主旨和段落结构</p></div>
+<div class="step"><div class="n">2</div><p><b>逐空分析</b>：空格前后各 1–2 句，找指代(this/it)/逻辑(however/because)/话题词三类信号</p></div>
+<div class="step"><div class="n">3</div><p><b>选项初筛</b>：先排除明显话题不符的 2 个多余项</p></div>
+<div class="step"><div class="n">4</div><p><b>逐空匹配+全文复查</b>：填完通读，确认每句都"长"在正确位置</p></div>
+</div>
+<div class="warn"><b>干扰项特征：</b>七选五的多余选项通常<b>话题完全相关、语法完全正确，但指代对象或逻辑方向对不上</b>。比如空格前说"这种方法有局限"，干扰项却说"这种方法很有效"——话题对、态度反。</div>
+
+<h3>题型 C：段落标题（4 次，间歇性出现）</h3>
+<div class="q"><b>形式：</b>一篇文章分为 5 个编号部分（首尾段不编号），从 A–G 标题中为每部分选最合适的小标题（2 个多余）。</div>
+<div class="q"><b>真题例（2020 眼神交流）：</b>A Eye fixations are brief / B Too much eye contact is instinctively felt to be rude / C Eye contact can be a friendly social signal / D Personality can affect how a person reacts to eye contact。</div>
+<div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+<div class="step"><div class="n">1</div><p><b>逐段找主旨句</b>：通常在段首或段尾，偶尔隐含</p></div>
+<div class="step"><div class="n">2</div><p><b>标题三原则</b>：覆盖全段（警惕以偏概全）+ 简洁（名词短语）+ 不重复</p></div>
+<div class="step"><div class="n">3</div><p><b>排除法</b>：先排除明显过窄/过宽/话题不符的标题，再逐段匹配</p></div>
+<div class="step"><div class="n">4</div><p><b>复查</b>：确认每个标题都能"一句话概括"对应段落，而非只抓住个别细节</p></div>
+</div>
+<div class="warn"><b>干扰项特征：</b>标题题最爱设<b>"部分正确"陷阱</b>——标题抓住了段落的一个细节，但忽略了段落的主要论点。做题时要问："这个标题能概括整段吗？还是只概括了某一句？"</div>
+
+<h3>题型 D：观点/人物匹配（1 次，2024 新题型）</h3>
+<div class="q"><b>形式：</b>给出若干人物的评论（访谈/观点摘录），从 A–G 概括句中为每个人物选最匹配的一句（2 个多余）。</div>
+<div class="q"><b>真题例（2024 美国博物馆归还文物）：</b>(41) Hannah：尼日利亚人无法前往史密森尼看贝宁青铜器，文物应作为其文化遗产的一部分向其开放。匹配句库 A–G 如 "Artifacts should be accessible to source communities"。</div>
+<div class="steps" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))">
+<div class="step"><div class="n">1</div><p><b>逐条提取核心主张</b>（不是情绪，是立场）</p></div>
+<div class="step"><div class="n">2</div><p><b>拆三要素</b>：观点对象（文物/博物馆/来源国）+ 态度（支持/反对/有条件）+ 论据类型</p></div>
+<div class="step"><div class="n">3</div><p><b>匹配句同样拆解</b>：主张对象+态度+论据类型</p></div>
+<div class="step"><div class="n">4</div><p><b>三要素全对才入选</b>；两个对一个错的都是干扰项</p></div>
+</div>
+<div class="note"><b>本质：</b>这仍是"语篇理解"题——考的是<b>观点识别与同义转述</b>能力，和阅读 Part A 的"作者态度题"同源。</div>
+</section>
+
+<section id="s4">
+<div class="sec-head"><h2>④ 共性衔接逻辑（底层一通百通）</h2><small>四题型共用</small></div>
+
+<div class="lead">无论考哪种题型，新题型的底层都是<b>语篇衔接（coherence）</b>：</div>
+
+<table>
+<tr><th>衔接手段</th><th>识别信号</th><th>在排序/七选五/标题题中的作用</th></tr>
+<tr><td><b>指代衔接</b></td><td>this / these / it / they / he / she / one / such / the former / latter</td><td>前后句/段的"粘合剂"，指代必须有先行词</td></tr>
+<tr><td><b>逻辑衔接</b></td><td>however / therefore / because / so / for example / in addition / meanwhile</td><td>标示段间/句间逻辑关系，决定先后顺序</td></tr>
+<tr><td><b>话题衔接</b></td><td>关键词/术语复现、同义替换、上义词/下义词</td><td>判断两段是否"谈同一件事"</td></tr>
+<tr><td><b>结构衔接</b></td><td>总分、并列、转折、因果、时间顺序</td><td>判断段落在全文中的位置功能</td></tr>
+</table>
+
+<div class="tip"><b>通用解题顺序：</b>① 通读全文（2–3 分钟）抓主旨和段落功能 → ② 标记所有衔接信号词 → ③ 先做"送分题"（有明确锚点的）→ ④ 再做"难题"（用排除法）→ ⑤ 最后通读全文验证连贯性（1 分钟）。</div>
+</section>
+
+<section id="s5">
+<div class="sec-head"><h2>⑤ 时间分配与训练建议</h2><small>Part B 总建议 15–18 分钟</small></div>
+
+<table>
+<tr><th>题型</th><th>建议用时</th><th>难度</th><th>预期得分</th></tr>
+<tr><td>段落排序</td><td>15–18 分钟</td><td>★★★★</td><td>8–10 分（方法成熟后送分）</td></tr>
+<tr><td>七选五</td><td>12–15 分钟</td><td>★★★☆</td><td>8–10 分（需要语感积累）</td></tr>
+<tr><td>段落标题</td><td>10–12 分钟</td><td>★★★</td><td>7–9 分（标题辨析需细心）</td></tr>
+<tr><td>观点匹配</td><td>12–15 分钟</td><td>★★★★</td><td>6–8 分（新题型需适应）</td></tr>
+</table>
+
+<div class="steps">
+<div class="step"><div class="n">①</div><p><b>按题型专项突破</b>：段落排序做 9 套（2010/11/14/17/18/19/23/25/26）、七选五做 8 套（2005/06/08/09/12/13/15/21）、标题做 4 套（2007/16/20/22）</p></div>
+<div class="step"><div class="n">②</div><p><b>精读+重排训练</b>：找一篇英语杂志文章（The Economist/TIME），打乱段落顺序后自己重排，再对照原文——最好的语篇衔接训练</p></div>
+<div class="step"><div class="n">③</div><p><b>衔接词积累</b>：整理"指代词+逻辑连接词+话题标记词"三张清单，每天过一遍，形成条件反射</p></div>
+<div class="step"><div class="n">④</div><p><b>关注命题趋势</b>：段落排序已三连（2023/25/26），2027 大概率继续；同时留意 2024 新题型是否会再创新变体</p></div>
+</div>
+
+<div class="tip"><b>配套资料：</b>详细分析 <code>规律/07_新题型专项分析.md</code>（含每题型真题例+干扰项拆解）。本页为图表版速查，做题前扫一遍趋势，做题后回来验证方法。</div>
+</section>
+
+</div>
+</body>
+</html>

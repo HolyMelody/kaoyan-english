@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考研英语一 · 完形填空专项（570 空真题建库）</title>
+<style>
+:root{--bg:#eef2f5;--ink:#132431;--sub:#51667a;--line:#d8e3ea;--brand:#1d5fae;--brand-d:#14497f;--deep:#0d2e44;--accent:#c0392b;--ok:#0b7d78}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 system-ui,-apple-system,"Microsoft YaHei",sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px 90px}
+.hero{background:linear-gradient(135deg,#0c2c42 0%,#14497f 55%,#1d5fae 100%);color:#fff;padding:44px 0 38px}
+.hero .wrap{padding-bottom:0}
+.crumb{font-size:14px;letter-spacing:.18em;opacity:.72;margin-bottom:12px;font-weight:600}
+.hero h1{margin:0 0 12px;font-size:36px;font-weight:800}
+.hero p{margin:0;max-width:880px;font-size:17px;opacity:.92}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.stats span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:6px 15px;font-size:14px}
+.stats b{font-size:16px}
+.toc{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.toc .in{max-width:1080px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px 24px;scrollbar-width:none}
+.toc a{flex:0 0 auto;text-decoration:none;color:#2d4557;font-size:14px;font-weight:700;padding:8px 12px;border-radius:999px;background:#f1f5f8;white-space:nowrap}
+.toc a:hover{background:#dce9f5;color:var(--brand-d)}
+section{margin-top:52px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.sec-head h2{margin:0;font-size:26px;color:var(--deep)}
+.sec-head small{color:var(--sub);font-size:14.5px}
+h3{font-size:19px;color:#1d3a5c;margin:30px 0 8px}
+h4{font-size:16.5px;color:#24466e;margin:20px 0 4px}
+p{margin:8px 0}
+.lead{font-size:16px;color:#3c5064}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:15px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(16,52,82,.05)}
+th{background:#0d2e44;color:#fff;font-weight:600;padding:9px 10px;text-align:left;font-size:13.5px;white-space:nowrap}
+td{padding:8px 10px;border-bottom:1px solid #eef1f5;vertical-align:top}
+tr:last-child td{border-bottom:0}
+.note{background:#fff8ec;border:1px solid #f0dcb0;border-radius:12px;padding:13px 22px;font-size:14.5px;color:#6b5a37;line-height:1.85;margin:16px 0}
+.tip{background:#eef6f4;border:1px solid #c4ddd7;border-radius:12px;padding:13px 22px;font-size:14.5px;color:#0d5c55;line-height:1.85;margin:16px 0}
+.warn{background:#fdeeee;border:1px solid #f0c9c9;border-radius:12px;padding:13px 22px;font-size:14.5px;color:#8a2a20;line-height:1.85;margin:16px 0}
+.q{background:#fff;border:1px solid #dfe7ef;border-left:4px solid var(--brand);border-radius:10px;padding:13px 20px;font-size:15.5px;margin:14px 0;color:#1d3a5c}
+.q b{color:var(--brand-d)}
+.en{background:#0d2e44;color:#e8f0f8;border-radius:10px;padding:16px 20px;font-family:Georgia,"Times New Roman",serif;font-size:15.5px;line-height:1.75;white-space:pre-wrap;margin:12px 0}
+.zh{background:#f4f8fb;border-left:3px solid #9db8d4;border-radius:0 10px 10px 0;padding:12px 18px;font-size:14.5px;color:#41566e;margin:10px 0;line-height:1.8}
+.score{background:#f0f7f4;border:1px solid #c2ddd4;border-radius:10px;padding:12px 18px;font-size:14.5px;color:#14524a;margin:12px 0;line-height:1.8}
+.score b{color:#0b7d78}
+.kw{color:var(--brand-d);font-weight:700}
+.chart{background:#fff;border:1px solid #e0e7ee;border-radius:14px;padding:20px 24px;margin:18px 0}
+.chart h4{margin-top:0}
+.barrow{display:flex;align-items:center;gap:12px;margin:9px 0;font-size:14px}
+.barrow .lab{flex:0 0 170px;text-align:right;color:#33475c;font-weight:600}
+.barrow .track{flex:1;background:#eef1f5;border-radius:6px;height:26px;position:relative;overflow:hidden}
+.barrow .fill{height:100%;border-radius:6px;background:linear-gradient(90deg,#1d5fae,#3d7fc4);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff;font-size:12.5px;font-weight:700}
+.barrow .val{flex:0 0 70px;font-size:13px;color:var(--sub)}
+.stack{display:flex;height:44px;border-radius:10px;overflow:hidden;margin:14px 0;font-size:13.5px;font-weight:700;color:#fff}
+.stack div{display:flex;align-items:center;justify-content:center;min-width:0}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:#41566e;margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin:16px 0}
+.step{background:#fff;border:1px solid #e0e7ee;border-radius:12px;padding:14px 16px}
+.step .n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--deep);color:#fff;align-items:center;justify-content:center;font-size:13px;font-weight:700;margin-bottom:8px}
+.step p{margin:0;font-size:14px;color:#41566e;line-height:1.7}
+@media(max-width:720px){.wrap{padding:0 14px 60px}.hero h1{font-size:27px}.barrow .lab{flex-basis:110px}.barrow .val{flex-basis:56px}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+<div class="crumb">考研英语一 · 专项手册</div>
+<h1>完形填空专项分析</h1>
+<p>1996–2026 共 <b>570 个空</b>逐空建库、按考点分类统计。结论先行：完形不是"词汇题"是"逻辑题"——73% 的空考词义，但一半以上其实是语境逻辑题。</p>
+<div class="stats">
+<span>真题覆盖 <b>30 年</b></span><span>建库空数 <b>570</b></span><span>词义辨析 <b>≈73%</b></span><span>逻辑关系 <b>16.8%</b></span><span>介词/搭配 <b>≈10%</b></span><span>答案均匀分布 <b>A148 B138 C140 D144</b></span>
+</div>
+</div></div>
+
+<div class="toc"><div class="in">
+<a href="#s1">考点分类</a><a href="#s2">逻辑关系细分</a><a href="#s3">高频答案词</a><a href="#s4">做题方法</a><a href="#s5">训练建议</a>
+</div></div>
+
+<div class="wrap">
+
+<section id="s1">
+<div class="sec-head"><h2>① 考点分类统计（570 空）</h2><small>逐空人工+规则分类</small></div>
+<div class="lead">把 570 个空按"考什么"分类后，分布非常集中——动词词义辨析一家独大，逻辑关系是第二梯队，介词搭配是稳定第三。</div>
+
+<div class="chart">
+<h4>考点大类占比</h4>
+<div class="barrow"><div class="lab">词义辨析·动词</div><div class="track"><div class="fill" style="width:100%">128 空 · 22.5%</div></div><div class="val">22.5%</div></div>
+<div class="barrow"><div class="lab">词义辨析·其他（未判词性等）</div><div class="track"><div class="fill" style="width:88%;background:linear-gradient(90deg,#6b21a8,#8b4fc9)">220 空 · 38.6%</div></div><div class="val">38.6%</div></div>
+<div class="barrow"><div class="lab">逻辑关系</div><div class="track"><div class="fill" style="width:42%;background:linear-gradient(90deg,#a8641a,#c98a2e)">96 空 · 16.8%</div></div><div class="val">16.8%</div></div>
+<div class="barrow"><div class="lab">词义辨析·形容词</div><div class="track"><div class="fill" style="width:14%;background:linear-gradient(90deg,#0b7d78,#12a3a3)">32 空 · 5.6%</div></div><div class="val">5.6%</div></div>
+<div class="barrow"><div class="lab">介词辨析</div><div class="track"><div class="fill" style="width:14%;background:linear-gradient(90deg,#546e7a,#7d93a8)">32 空 · 5.6%</div></div><div class="val">5.6%</div></div>
+<div class="barrow"><div class="lab">固定搭配·动词/形容词短语</div><div class="track"><div class="fill" style="width:6%;background:linear-gradient(90deg,#c0392b,#e0604f)">13 空 · 2.3%</div></div><div class="val">2.3%</div></div>
+<div class="barrow"><div class="lab">词义辨析·名词</div><div class="track"><div class="fill" style="width:10%;background:linear-gradient(90deg,#2e7d32,#43a047)">22 空 · 3.9%</div></div><div class="val">3.9%</div></div>
+<div class="barrow"><div class="lab">词义辨析·副词</div><div class="track"><div class="fill" style="width:7%;background:linear-gradient(90deg,#ad1457,#d4547f)">16 空 · 2.8%</div></div><div class="val">2.8%</div></div>
+<div class="barrow"><div class="lab">词性/语法+介词短语</div><div class="track"><div class="fill" style="width:5%;background:#dfe6ee;color:#41566e">11 空 · 1.9%</div></div><div class="val">1.9%</div></div>
+<div class="legend"><span><i style="background:#1d5fae"></i>词义辨析合计 ≈73%</span><span><i style="background:#a8641a"></i>逻辑关系 16.8%</span><span><i style="background:#546e7a"></i>介词/搭配/语法 ≈10%</span></div>
+</div>
+
+<div class="warn"><b>关键结论：</b>"词义辨析"占 73%，但其中<b>一半以上其实是语境逻辑题</b>——四个近义词里选"语境最贴的那个"，而不是"认识的那个"。真正的纯词汇题（脱离上下文也能选）不到 20%。动词是第一大考点（128 空），形容词/副词/名词合计 70 空，说明完形偏爱"动作与状态"的细微差别。</div>
+
+<h3>词义辨析内部：动词为何一枝独秀？</h3>
+<table>
+<tr><th>词性</th><th>空数</th><th>占比</th><th>高频考点</th></tr>
+<tr><td><b>动词</b></td><td>128</td><td>22.5%</td><td>近义动词辨析（rise/climb/increase）、动词短语（account for/consist of/result from）、及物/不及物</td></tr>
+<tr><td>未判词性</td><td>58</td><td>10.2%</td><td>跨词性选项（名词/动词/形容词混排），考词性判断</td></tr>
+<tr><td>形容词</td><td>32</td><td>5.6%</td><td>程度副词+形容词组合（substantial/significant/sharply vs slightly）</td></tr>
+<tr><td>介词</td><td>32</td><td>5.6%</td><td>固定搭配介词（depend on/lead to/result in）</td></tr>
+<tr><td>名词</td><td>22</td><td>3.9%</td><td>抽象名词辨析（issue/problem/matter）</td></tr>
+<tr><td>副词</td><td>16</td><td>2.8%</td><td>程度/频率/方式副词（highly/rarely/gradually）</td></tr>
+</table>
+
+<div class="tip"><b>备考启示：</b>动词词义辨析是完形的"第一战场"——每天精读 1 篇真题文章时，刻意积累"同义动词组"（rise/climb/increase/go up/ascend）和"易混动词短语"（account for/consist of/result from/contribute to），比背单词书效率高 10 倍。</div>
+</section>
+
+<section id="s2">
+<div class="sec-head"><h2>② 逻辑关系细分（96 空）</h2><small>第二大考点</small></div>
+<div class="lead">96 个逻辑关系空按类型细分，<b>转折/对比一家独大（31 空，占逻辑题 32%）</b>——however/although/while 是完形的"高频暗器"。</div>
+
+<table>
+<tr><th>逻辑类型</th><th>频次</th><th>占比</th><th>典型信号词</th><th>解题要点</th></tr>
+<tr><td><b>转折/对比</b></td><td>31</td><td>32.3%</td><td>but / however / yet / although / while / whereas</td><td>最高频！看到转折词先排除同向选项</td></tr>
+<tr><td><b>因果</b></td><td>10</td><td>10.4%</td><td>because / so / therefore / as a result / since</td><td>原因在前结果在后，注意因果倒置陷阱</td></tr>
+<tr><td><b>条件</b></td><td>7</td><td>7.3%</td><td>if / unless / provided that / only if</td><td>条件句时态要一致，虚拟语气是陷阱</td></tr>
+<tr><td><b>时间</b></td><td>6</td><td>6.3%</td><td>when / until / after / before / once / as</td><td>动作先后顺序，注意完成时</td></tr>
+<tr><td><b>递进/并列</b></td><td>6</td><td>6.3%</td><td>and / also / furthermore / moreover / in addition</td><td>同向递进，选项态度应一致</td></tr>
+<tr><td><b>举例/解释</b></td><td>4</td><td>4.2%</td><td>for example / such as / that is</td><td>例子服务于观点，注意例子≠主旨</td></tr>
+<tr><td><b>选择/替代</b></td><td>3</td><td>3.1%</td><td>either...or / rather than / instead of / or</td><td>注意"不是A而是B"结构</td></tr>
+<tr><td><b>对比/比较</b></td><td>3</td><td>3.1%</td><td>than / compared with / unlike / similar to</td><td>比较级/最高级呼应</td></tr>
+<tr><td>其他（让步/目的/结果等）</td><td>26</td><td>27.1%</td><td>although / in order to / so...that / despite</td><td>长尾分布，逐个识别</td></tr>
+</table>
+
+<div class="chart">
+<h4>逻辑关系空的"信号词→选项"对应关系</h4>
+<div class="q"><b>转折信号词</b>（but/however/although/while）→ 空格后选项应与前文<b>相反</b>：前文说"有效"→ 空格选"有局限"；前文说"简单"→ 空格选"复杂"。</div>
+<div class="q"><b>因果信号词</b>（because/so/therefore）→ 空格选项应是<b>原因或结果</b>：because 后接原因，so 后接结果，注意不要选"并列"项。</div>
+<div class="q"><b>举例信号词</b>（for example/such as）→ 空格后必跟<b>具体实例</b>，不是抽象观点；选项若是"观点句"则排除。</div>
+<div class="q"><b>递进信号词</b>（furthermore/moreover/also）→ 空格选项应与前文<b>同向加强</b>，不是转折。</div>
+</div>
+</section>
+
+<section id="s3">
+<div class="sec-head"><h2>③ 高频答案词 TOP 10</h2><small>570 空统计</small></div>
+<div class="lead">答案词分布揭示命题人的"偏好"——逻辑连接词和高频副词反复出现。</div>
+
+<table>
+<tr><th>排名</th><th>答案词</th><th>次数</th><th>考点</th><th>典型场景</th></tr>
+<tr><td>1</td><td><span class="kw">while</span></td><td>7</td><td>转折/对比</td><td>"A claims X, while B argues Y"——经典对比句，最爱考</td></tr>
+<tr><td>2</td><td><span class="kw">however</span></td><td>5</td><td>转折</td><td>句首/句中转折，最常见逻辑词</td></tr>
+<tr><td>3</td><td><span class="kw">although</span></td><td>5</td><td>让步转折</td><td>"Although A, B"——让步在前主句在后</td></tr>
+<tr><td>4</td><td><span class="kw">for example</span></td><td>5</td><td>举例</td><td>引出具体例证，后面必跟实例</td></tr>
+<tr><td>5</td><td><span class="kw">because</span></td><td>4</td><td>因果</td><td>解释原因，注意与 so 的因果方向</td></tr>
+<tr><td>6</td><td><span class="kw">therefore</span></td><td>3</td><td>因果</td><td>书面因果，后接逗号+主句</td></tr>
+<tr><td>7</td><td><span class="kw">but</span></td><td>3</td><td>转折</td><td>最简单的转折，往往在选项中当"干扰"</td></tr>
+<tr><td>8</td><td><span class="kw">instead</span></td><td>3</td><td>替代</td><td>"A instead of B"——替代关系</td></tr>
+<tr><td>9</td><td><span class="kw">such as</span></td><td>3</td><td>举例</td><td>限定范围的举例，比 for example 更紧凑</td></tr>
+<tr><td>10</td><td><span class="kw">even</span></td><td>3</td><td>递进</td><td>"even worse/better"——程度递进</td></tr>
+</table>
+
+<div class="note"><b>答案分布：</b>A 148 / B 138 / C 140 / D 144——四个选项出现频率几乎均等，<b>不存在"C 最多"的玄学规律</b>，别押题。高频答案词集中在"逻辑连接词+程度副词"，说明完形的考点重心在"句间关系"而非"句内词汇"。</div>
+</section>
+
+<section id="s4">
+<div class="sec-head"><h2>④ 做题方法论</h2><small>四步法</small></div>
+
+<div class="steps">
+<div class="step"><div class="n">1</div><p><b>通读全文（3 分钟）</b>不急着做题，先抓主旨和逻辑骨架——这篇文章"在争论什么"、"立场是什么"。完形的答案 80% 在语境里，不在单词里。</p></div>
+<div class="step"><div class="n">2</div><p><b>找逻辑信号词（2 分钟）</b>把 however/therefore/because/for example/although 等标出来——这些词是"路标"，告诉你空格前后是什么关系。</p></div>
+<div class="step"><div class="n">3</div><p><b>逐空定位（10 分钟）</b>每空先看前后 1–2 句找信号，再看四个选项的词性和含义，最后代入验证。优先做"送分题"（有明确信号词的），再做"难题"。</p></div>
+<div class="step"><div class="n">4</div><p><b>全文复查（2 分钟）</b>把 20 个答案填进去通读一遍——如果某个空填进去读起来别扭，大概率错了。检查时态、单复数、固定搭配。</p></div>
+</div>
+
+<h3>高频考点应对策略</h3>
+<table>
+<tr><th>考点</th><th>占比</th><th>应对策略</th></tr>
+<tr><td><b>动词词义辨析</b></td><td>22.5%</td><td>积累同义动词组+易混短语；看语境不看词典</td></tr>
+<tr><td><b>逻辑关系</b></td><td>16.8%</td><td>先找信号词定关系，再排选项；转折题先排同向</td></tr>
+<tr><td><b>形容词/副词</b></td><td>8.4%</td><td>注意程度副词（highly/rarely/gradually）和褒贬色彩</td></tr>
+<tr><td><b>介词/固定搭配</b></td><td>8.9%</td><td>背高频搭配（depend on/lead to/result in/account for）</td></tr>
+<tr><td><b>名词辨析</b></td><td>3.9%</td><td>抽象名词辨析（issue/problem/matter/affair）</td></tr>
+</table>
+
+<div class="warn"><b>常见错误：</b>① 脱离语境背单词——完形考的是"语境中的词"不是"词典中的词"；② 看到生词就慌——80% 的空可以通过上下文逻辑推出；③ 做题顺序错——先易后难，不要从第 1 题做到第 20 题；④ 忽略全文复查——10 个空里至少有 1 个是"填进去才发现不对"的。</div>
+</section>
+
+<section id="s5">
+<div class="sec-head"><h2>⑤ 训练建议</h2><small>按投入产出排序</small></div>
+
+<div class="steps">
+<div class="step"><div class="n">①</div><p><b>精读真题（每天 1 篇）</b>不要只做题，把每个空的"正确答案+错误选项"都分析一遍——为什么 A 对 B 错？错在哪个逻辑/搭配/词义上？</p></div>
+<div class="step"><div class="n">②</div><p><b>积累同义词组（每天 10 分钟）</b>动词组（rise/climb/increase）、形容词组（significant/substantial/considerable）、副词组（highly/remarkably/exceptionally）——完形的选项就是这些词的排列组合。</p></div>
+<div class="step"><div class="n">③</div><p><b>逻辑关系专项（每周 2 次）</b>专门练转折/因果/举例题——把 96 个逻辑空的真题单独抽出来做，形成"见信号词→定关系→选选项"的条件反射。</p></div>
+<div class="step"><div class="n">④</div><p><b>限时模拟（考前 1 个月）</b>每周 1 套完整完形（20 分钟/篇），训练节奏感。目标：18 分钟做完，留 2 分钟检查。</p></div>
+</div>
+
+<div class="tip"><b>配套资料：</b>逐空数据库 <code>_md_work/cloze_final.json</code>（570 空结构化数据）、分类结果 <code>cloze_classified.json</code>、详细分析 <code>规律/06_完形填空专项分析.md</code>。本页为图表版速查，做题前扫一遍，做题后回来验证。</div>
+</section>
+
+</div>
+</body>
+</html>

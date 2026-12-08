@@ -1,0 +1,616 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>考研英语一 · 写作专项手册（出版级）</title>
+<style>
+:root{--bg:#eef2f5;--ink:#132431;--sub:#51667a;--line:#d8e3ea;--brand:#1d5fae;--brand-d:#14497f;--deep:#0d2e44;--accent:#c0392b;--ok:#0b7d78}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 system-ui,-apple-system,"Microsoft YaHei",sans-serif}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px 90px}
+.hero{background:linear-gradient(135deg,#0c2c42 0%,#14497f 55%,#1d5fae 100%);color:#fff;padding:48px 0 42px}
+.hero .wrap{padding-bottom:0}
+.crumb{font-size:14px;letter-spacing:.18em;opacity:.72;margin-bottom:12px;font-weight:600}
+.hero h1{margin:0 0 12px;font-size:38px;font-weight:800}
+.hero p{margin:0;max-width:900px;font-size:17px;opacity:.92}
+.stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.stats span{background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);border-radius:999px;padding:6px 15px;font-size:14px}
+.stats b{font-size:16px}
+.toc{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.toc .in{max-width:1120px;margin:0 auto;display:flex;gap:6px;overflow-x:auto;padding:10px 24px;scrollbar-width:none}
+.toc a{flex:0 0 auto;text-decoration:none;color:#2d4557;font-size:14px;font-weight:700;padding:8px 12px;border-radius:999px;background:#f1f5f8;white-space:nowrap}
+.toc a:hover{background:#dce9f5;color:var(--brand-d)}
+section{margin-top:56px;scroll-margin-top:76px}
+.sec-head{display:flex;align-items:baseline;gap:12px;margin-bottom:6px;flex-wrap:wrap}
+.sec-head h2{margin:0;font-size:27px;color:var(--deep)}
+.sec-head small{color:var(--sub);font-size:14.5px}
+h3{font-size:20px;color:#1d3a5c;margin:34px 0 10px}
+h4{font-size:17px;color:#24466e;margin:24px 0 6px}
+p{margin:8px 0}
+.lead{font-size:16px;color:#3c5064}
+table{width:100%;border-collapse:collapse;margin:14px 0;font-size:14.5px;background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 1px 4px rgba(16,52,82,.05)}
+th{background:#0d2e44;color:#fff;font-weight:600;padding:9px 10px;text-align:left;font-size:13px;white-space:nowrap}
+td{padding:8px 10px;border-bottom:1px solid #eef1f5;vertical-align:top}
+tr:last-child td{border-bottom:0}
+.note{background:#fff8ec;border:1px solid #f0dcb0;border-radius:12px;padding:13px 22px;font-size:14.5px;color:#6b5a37;line-height:1.85;margin:16px 0}
+.tip{background:#eef6f4;border:1px solid #c4ddd7;border-radius:12px;padding:13px 22px;font-size:14.5px;color:#0d5c55;line-height:1.85;margin:16px 0}
+.warn{background:#fdeeee;border:1px solid #f0c9c9;border-radius:12px;padding:13px 22px;font-size:14.5px;color:#8a2a20;line-height:1.85;margin:16px 0}
+.q{background:#fff;border:1px solid #dfe7ef;border-left:4px solid var(--brand);border-radius:10px;padding:13px 20px;font-size:15.5px;margin:14px 0;color:#1d3a5c}
+.q b{color:var(--brand-d)}
+.en{background:#0d2e44;color:#e8f0f8;border-radius:10px;padding:16px 20px;font-family:Georgia,"Times New Roman",serif;font-size:15px;line-height:1.75;white-space:pre-wrap;margin:12px 0}
+.zh{background:#f4f8fb;border-left:3px solid #9db8d4;border-radius:0 10px 10px 0;padding:12px 18px;font-size:14px;color:#41566e;margin:10px 0;line-height:1.8}
+.score{background:#f0f7f4;border:1px solid #c2ddd4;border-radius:10px;padding:12px 18px;font-size:14.5px;color:#14524a;margin:12px 0;line-height:1.8}
+.score b{color:#0b7d78}
+.kw{color:var(--brand-d);font-weight:700}
+.chart{background:#fff;border:1px solid #e0e7ee;border-radius:14px;padding:20px 24px;margin:18px 0}
+.chart h4{margin-top:0}
+.barrow{display:flex;align-items:center;gap:12px;margin:9px 0;font-size:14px}
+.barrow .lab{flex:0 0 200px;text-align:right;color:#33475c;font-weight:600}
+.barrow .track{flex:1;background:#eef1f5;border-radius:6px;height:26px;position:relative;overflow:hidden}
+.barrow .fill{height:100%;border-radius:6px;background:linear-gradient(90deg,#1d5fae,#3d7fc4);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;color:#fff;font-size:12.5px;font-weight:700}
+.barrow .val{flex:0 0 80px;font-size:13px;color:var(--sub)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:13.5px;color:#41566e;margin-top:10px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.essay{background:#fff;border:1px solid #e0e7ee;border-radius:14px;padding:22px 26px;margin:18px 0}
+.essay h4{margin:0 0 4px;font-size:18px;color:#12283d}
+.essay .meta{font-size:13.5px;color:var(--sub);margin-bottom:10px}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:16px 0}
+.step{background:#fff;border:1px solid #e0e7ee;border-radius:12px;padding:14px 16px}
+.step .n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--deep);color:#fff;align-items:center;justify-content:center;font-size:13px;font-weight:700;margin-bottom:8px}
+.step p{margin:0;font-size:14px;color:#41566e;line-height:1.7}
+.code{background:#0d2e44;color:#e8f0f8;border-radius:8px;padding:12px 16px;font-family:Consolas,monospace;font-size:13.5px;line-height:1.7;white-space:pre-wrap;margin:10px 0}
+.slot{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+.slot th{background:#1d3a5c;font-size:12.5px;padding:7px 9px}
+.slot td{padding:7px 9px;font-size:13.5px}
+@media(max-width:720px){.wrap{padding:0 14px 60px}.hero h1{font-size:28px}.barrow .lab{flex-basis:130px}.barrow .val{flex-basis:60px}}
+</style>
+</head>
+<body>
+<div class="hero"><div class="wrap">
+<div class="crumb">考研英语一 · 专项手册 · 出版级</div>
+<h1>写作专项手册</h1>
+<p>综合 <b>李云作文体系（18 份）+ 27AI归来模板（34 份）+ 英语一作文资料（13 份）+ 孙笑飞笔记 + 写作真题40篇 + 1996–2026 全部真题题目</b> 的分析成果：26 年大作文题型演变、22 年小作文题型全记录、<b>7 篇必背作文整篇精讲</b>、方法论体系、主题词库与训练路径。</p>
+<div class="stats">
+<span>大作文 <b>26 年</b>逐年核对</span><span>小作文 <b>22 年</b>题目全收录</span><span>必背范文 <b>7 篇整篇精讲</b></span><span>范文弹药库 <b>40+ 篇</b></span><span>模板来源 <b>6 家体系</b></span><span>当前重点 <b>图表写作</b></span>
+</div>
+</div></div>
+
+<div class="toc"><div class="in">
+<a href="#s1">命题史·演变</a><a href="#s2">真题题库</a><a href="#s3">大作文题型</a><a href="#s4">小作文体裁</a><a href="#s5">精讲·小作文</a><a href="#s6">精讲·大作文</a><a href="#s7">方法论体系</a><a href="#s8">词库句型</a><a href="#s9">训练路径</a>
+</div></div>
+
+<div class="wrap">
+
+<!-- ============ 1 命题史 ============ -->
+<section id="s1">
+<div class="sec-head"><h2>① 命题史：大作文 26 年演变</h2><small>1996–2026 逐年核对</small></div>
+
+<div class="lead">英语一大作文 1996 年改革后经历了三次形态：<b>单图画（绝对主流 18 年）→ 图画变体（对话型/综合型）→ 图表化（2024 起）</b>。当前正处于"图画→图表"转型期，2027 大概率延续图表或图+表混合。</div>
+
+<div class="chart">
+<h4>大作文题型频次（2001–2026，26 年）</h4>
+<div class="barrow"><div class="lab">一幅图·非对话型</div><div class="track"><div class="fill" style="width:100%">9 次 · 主要 2001–2018</div></div><div class="val">34.6%</div></div>
+<div class="barrow"><div class="lab">两幅图（对比/并列）</div><div class="track"><div class="fill" style="width:67%;background:linear-gradient(90deg,#c0392b,#e0604f)">6 次 · 2003–2020</div></div><div class="val">23.1%</div></div>
+<div class="barrow"><div class="lab">一幅图·对话型</div><div class="track"><div class="fill" style="width:44%;background:linear-gradient(90deg,#6b21a8,#8b4fc9)">4 次 · 2012/19/21/22</div></div><div class="val">15.4%</div></div>
+<div class="barrow"><div class="lab">图+图结合/there be</div><div class="track"><div class="fill" style="width:22%;background:linear-gradient(90deg,#546e7a,#7d93a8)">4 次 · 零散分布</div></div><div class="val">15.4%</div></div>
+<div class="barrow"><div class="lab" style="color:#0b7d78">图表类（2024–26）</div><div class="track"><div class="fill" style="width:33%;background:linear-gradient(90deg,#0b7d78,#12a3a3)">3 次 · 转型期</div></div><div class="val">11.5%</div></div>
+</div>
+
+<h3>三次形态演变时间线</h3>
+<table>
+<tr><th>时期</th><th>题型</th><th>代表年份</th><th>命题特征</th></tr>
+<tr><td><b>2001–2018</b></td><td>图画绝对主导</td><td>单图 9 次、双图 6 次、对话型 4 次</td><td>社会现象/道德寓意/文化评论，主题集中在"青年-社会-传统"</td></tr>
+<tr><td><b>2019–2023</b></td><td>图画变体增多</td><td>对话型 4 次（2019/21/22）、综合型 1 次（2023）</td><td>图画载体多样化：漫画、双格、图+文字材料</td></tr>
+<tr><td><b>2024–2026</b></td><td><b>图表化</b></td><td>图+柱状图（2024）、表格（2025）、双图表（2026）</td><td><b>数据描述+趋势分析取代画面描述</b>，贴近英语二风格</td></tr>
+</table>
+
+<div class="warn"><b>转型信号（必须重视）：</b>2024 图画+柱状图（过渡）→ 2025 纯表格（首次）→ 2026 双图表（饼+柱）。图画已连续 2 年缺席。<b>2027 备考策略：图表写作（表格/柱状/饼图/线图/双图表全覆盖）为第一优先级，图画作文保持手感但不再是唯一重点。</b>图表与图画底层方法论相通（描述素材→分析原因→评论升华），只是"素材层"不同。</div>
+</section>
+
+<!-- ============ 2 真题题库 ============ -->
+<section id="s2">
+<div class="sec-head"><h2>② 真题题库（1996–2026 全收录）</h2><small>小作文题目原文 + 大作文题型主题</small></div>
+<div class="lead">以下为逐年核对的真题记录。小作文为题目原文（OCR 清理后）；大作文图画内容无法 OCR，以题型+主题描述代替，完整图画见各年真题 PDF。</div>
+
+<h3>小作文题目全记录（2005–2026）</h3>
+<table>
+<tr><th>年份</th><th>题目（摘要）</th><th>体裁</th><th>要点</th></tr>
+<tr><td>2005</td><td>编辑工作不符预期，写信辞职（致 Mr. Wang）</td><td>辞职信</td><td>说明决定+原因+道歉</td></tr>
+<tr><td>2006</td><td>向希望工程部门写信，资助远方孩子求助助</td><td>求助信</td><td>说明资助意愿+孩子条件+计划</td></tr>
+<tr><td>2007</td><td>给大学图书馆写信提服务改进建议</td><td>建议信</td><td>具体建议+理由</td></tr>
+<tr><td>2008</td><td>还加拿大房东 Bob 的音乐 CD，致歉+给方案</td><td>道歉信</td><td>道歉+解决方案</td></tr>
+<tr><td>2009</td><td>给报社编辑写信谈"限塑令"白色污染</td><td>建议信</td><td>观点+2-3 条建议</td></tr>
+<tr><td>2010</td><td>研究生会招募国际会议志愿者通知</td><td>通知</td><td>资格+其他信息</td></tr>
+<tr><td>2011</td><td>给朋友写信推荐一部电影并说明理由</td><td>推荐信</td><td>推荐对象+理由</td></tr>
+<tr><td>2012</td><td>以学生会名义给国际新生写欢迎邮件</td><td>欢迎信</td><td>欢迎+校园生活建议</td></tr>
+<tr><td>2013</td><td>邀请外教担任英语演讲比赛评委</td><td>邀请信</td><td>活动详情+邀请理由</td></tr>
+<tr><td>2014</td><td>给校长写信建议改善学生身体状况</td><td>建议信</td><td>问题+具体建议</td></tr>
+<tr><td>2015</td><td>俱乐部读书会推荐一本书给成员</td><td>推荐信</td><td>推荐对象+理由</td></tr>
+<tr><td>2016</td><td>图书管理员身份给国际新生写图书馆通知</td><td>通知</td><td>图书馆信息+使用指南</td></tr>
+<tr><td>2017</td><td>给澳洲新教授 James Cook 推荐城市旅游景点</td><td>推荐信</td><td>推荐对象+理由</td></tr>
+<tr><td>2018</td><td>邀请国际专家参加毕业典礼（时间地点等）</td><td>邀请信</td><td>典礼信息+邀请理由</td></tr>
+<tr><td>2019</td><td>"支教农村小学"项目答复国际学生志愿者咨询</td><td>回复信</td><td>项目详情说明</td></tr>
+<tr><td>2020</td><td>学生会通知国际学生参加歌唱比赛</td><td>通知</td><td>比赛信息+报名方式</td></tr>
+<tr><td>2021</td><td>给刚到校的国际学生 James 写邮件（欢迎+建议）</td><td>欢迎信</td><td>欢迎+适应建议</td></tr>
+<tr><td>2022</td><td>回信：年轻人做社区志愿者的两点建议</td><td>建议信</td><td>回应+建议</td></tr>
+<tr><td>2023</td><td>招募学生担任 Prof. Smith 校园体育研究助理</td><td>通知</td><td>职责+要求</td></tr>
+<tr><td>2024</td><td>回复国际学生 Paul：古代中国科学家口头报告建议</td><td>回复信</td><td>感谢+建议+鼓励</td></tr>
+<tr><td>2025</td><td>回复同学 Paul：年轻工匠校园展示+帮忙准备</td><td>回复信</td><td>回应两个问题</td></tr>
+<tr><td>2026</td><td>回复同学 Paul：中国家庭手写信展览咨询</td><td>回复信</td><td>感谢+参观意愿+建议</td></tr>
+</table>
+<div class="legend"><span><b>体裁分布：</b>建议信 ~5 / 通知 ~4 / 回信·回复 ~5 / 推荐信 ~3 / 邀请信 ~2 / 欢迎信 ~2 / 道歉·求助·辞职等 ~1</span></div>
+<div class="warn"><b>趋势：</b>2024–2026 <b>连续三年"回信"</b>（来信→两个诉求结构），且都是"同学 Paul 来信"模式。2027 大概率延续回信或通知。建议信是万能体裁，任何题目都能往"提建议"上靠。</div>
+
+<h3>大作文题目全记录（2001–2026）</h3>
+<table>
+<tr><th>年份</th><th>题型</th><th>主题/素材</th><th>核心寓意方向</th></tr>
+<tr><td>2001</td><td>图画</td><td>爱心（给老人/残疾人让座等）</td><td>什么是爱/如何表达爱</td></tr>
+<tr><td>2002</td><td>图画</td><td>美国女孩穿中国传统服装（文化-民族与国际）</td><td>文化融合/民族文化自信</td></tr>
+<tr><td>2003</td><td>两幅图</td><td>温室花朵经不起风雨</td><td>逆境成长/经得起考验</td></tr>
+<tr><td>2004</td><td>图画</td><td>终点又是新起点（跑道/接力）</td><td>终点即起点/永不停歇</td></tr>
+<tr><td>2005</td><td>图画</td><td>弹簧/年轻人经受考验</td><td>磨练成才/韧性</td></tr>
+<tr><td>2006</td><td>两幅图</td><td>"把崇拜写在脸上"花 300 元做"小贝头"（贝克汉姆）</td><td>明星崇拜/理性追星</td></tr>
+<tr><td>2007</td><td>图+图结合</td><td>成功/目标（两图并列）</td><td>目标与行动</td></tr>
+<tr><td>2008</td><td>两幅图</td><td>"你一条腿我一条腿，你我一起走南闯北"（两头驴拉车）</td><td>团队精神/合作共赢</td></tr>
+<tr><td>2009</td><td>there be 句型</td><td>网络时代的"近"与"惑"</td><td>网络利弊/正确使用</td></tr>
+<tr><td>2010</td><td>there be 句型</td><td>"文化火锅"（多元文化融合）</td><td>文化多样性/包容开放</td></tr>
+<tr><td>2011</td><td>图画</td><td>年轻人跳舞/时尚追求</td><td>青年选择/价值观</td></tr>
+<tr><td>2012</td><td>对话型图画</td><td>两人对话（房产/物价等社会话题）</td><td>社会现象评论</td></tr>
+<tr><td>2013</td><td>图画</td><td>时装/个性表达</td><td>个性与从众</td></tr>
+<tr><td>2014</td><td>两幅图</td><td>相携/扶老携幼或类似温情对比</td><td>人际温情/社会变迁</td></tr>
+<tr><td>2015</td><td>图画</td><td>"低头族"手机依赖</td><td>手机依赖/人际疏离</td></tr>
+<tr><td>2016</td><td>两幅图</td><td>科研/学术诚信相关</td><td>学术精神/创新</td></tr>
+<tr><td>2017</td><td>两幅图</td><td>奋斗/拼搏主题</td><td>奋斗成就梦想</td></tr>
+<tr><td>2018</td><td>图画</td><td>教育/学习方法</td><td>教育理念/终身学习</td></tr>
+<tr><td>2019</td><td>对话型图画</td><td>社会热点对话</td><td>公共议题讨论</td></tr>
+<tr><td>2020</td><td>两幅图</td><td>"习惯"（疫情期间生活习惯变化）</td><td>习惯改变/适应</td></tr>
+<tr><td>2021</td><td>对话型图画</td><td>青年奋斗/社会贡献</td><td>青年担当</td></tr>
+<tr><td>2022</td><td>对话型图画</td><td>社会现象对话</td><td>公共议题</td></tr>
+<tr><td>2023</td><td>图画综合型</td><td>图画+文字材料结合</td><td>文化传承/传统与现代</td></tr>
+<tr><td>2024</td><td><b>图+柱状图</b></td><td>图画+某市近三年公园数量（670→532→406 座）</td><td>生态保护/城市发展</td></tr>
+<tr><td>2025</td><td><b>表格</b></td><td>全国居民每百户耐用消费品拥有量（空调75.2→145.9、洗衣机83.7→98.2、冰箱85.5→103.4 台，2014–2023）</td><td>消费升级/生活水平提高</td></tr>
+<tr><td>2026</td><td><b>双图表</b></td><td>养老机器人消费者接受度+首要关注点调查（饼图+柱状图）</td><td>养老科技/社会老龄化</td></tr>
+</table>
+<div class="note"><b>说明：</b>2001–2022 图画题目的"主题/素材"栏为概括描述，具体画面以各年真题 PDF 为准（图画无法 OCR 为文字）。2023–2026 为文字题目，可完整还原。</div>
+</section>
+
+<!-- ============ 3 大作文题型 ============ -->
+<section id="s3">
+<div class="sec-head"><h2>③ 大作文题型详解</h2><small>五种题型·方法论+公式</small></div>
+
+<h3>题型 A：一幅图·非对话型（9 次，经典主流）</h3>
+<div class="q"><b>形式：</b>一幅漫画/图画 + 图旁文字（caption），要求 describe→interpret→comment。</div>
+<div class="score"><b>方法论：</b>五信息点骨架（人物/动作/场景/对话/象征）→ 一句话压缩 → 引申寓意 → 评论升华。<b>必须引用图旁文字</b>——这是图画作文的"题眼"，很多考生漏掉直接丢内容分。</div>
+<div class="code">P1 描图段（~25%）
+  As is vividly depicted... + 细节1 + 细节2 + while对比 + The caption reads...
+P2 寓意段（~30%）
+  The cartoonist intends to... + 核心寓意(the more...the more...) + 论证展开
+P3 对策段（~35%）
+  To address this... + 社会对策 + 个人对策 + Only by...can we...升华</div>
+
+<h3>题型 B：两幅图（6 次）</h3>
+<div class="q"><b>形式：</b>两幅图并列或对比，要求描述+解释社会现象+观点。</div>
+<div class="score"><b>方法论：</b>分别描述 → 找异同 → 对比分析 → 升华。<b>必须点明"对比关系"</b>（contrast/whereas），寓意要说清"两图关系=什么寓意"（A vs B 的取舍），对策必须有明确立场不能两头都要。</div>
+<div class="code">P1 对比描写（~30%）
+  The two cartoons present a contrast + In the first/second panel + The caption reads...
+P2 寓意（~30%）
+  intends to expose/reveal a dilemma + not only...but also
+P3 对策（~35%）
+  not to reject but to use wisely + 具体建议(举例) + Only then...升华</div>
+
+<h3>题型 C：图表·表格/柱状/饼图/线图（3 次，当前最重要）</h3>
+<div class="q"><b>形式：</b>数据图表（表格/柱状图/饼图/线图/双图表），要求 describe→interpret→comment。</div>
+<div class="score"><b>方法论：</b>四层句库——数据句（rose from X to Y）→ 背景句（Several factors account for...）→ 原因句（To begin with/In addition）→ 升华句（Admittedly...Nevertheless...）。<b>动态图用"上升/下降"动词，静态图用"占比/分布"</b>；数据必须精确引用，趋势判断不能反。</div>
+<div class="code">P1 数据描述（~30%）
+  The table/chart presents statistics on... + rose from X% to Y% + while climbed...
+P2 原因分析（~35%）
+  Several factors account for... + To begin with原因① + In addition原因② + 数据深挖句
+P3 辩证展望（~30%）
+  Admittedly让步 + Nevertheless转折 + we can expect...升华</div>
+
+<h3>数据动词弹药库（按幅度选词）</h3>
+<table>
+<tr><th>幅度</th><th>上升</th><th>下降</th><th>平稳</th></tr>
+<tr><td>剧烈</td><td>surged / soared / skyrocketed</td><td>plummeted / plunged / nosedived</td><td>—</td></tr>
+<tr><td>明显</td><td>rose / climbed sharply</td><td>dropped / fell significantly</td><td>stayed roughly the same</td></tr>
+<tr><td>温和</td><td>increased gradually</td><td>declined slightly</td><td>remained largely unchanged</td></tr>
+<tr><td>占比</td><td colspan="2">accounted for / made up / represented</td><td>—</td></tr>
+</table>
+
+<h3>题型 D：图+表混合（1 次，2024 首考）</h3>
+<div class="q"><b>形式：</b>一幅图画 + 一张图表，要求 describe both→interpret→comment。</div>
+<div class="score"><b>方法论：</b>图画定主题、图表给论据——先画后表，画是"是什么"，表是"证明"。<b>必须整合</b>：第二段要说明图表如何互相印证（reinforce/complement each other），不能割裂。</div>
+<div class="code">P1 双素材描述（~35%）
+  The cartoon depicts... + Beside it, a chart shows that... + The caption reads...
+P2 整合分析（~30%）
+  The two pieces reinforce each other + cartoon illustrates...while chart quantifies...
+  + Together they reveal not...but...
+P3 意义展望（~30%）
+  carries significant implications + On the one hand...On the other hand... + serve as a bridge升华</div>
+
+<h3>题型 E：对话型/there be/综合型（少量年份）</h3>
+<div class="score"><b>对话型：</b>归纳对话双方观点 → 提炼分歧/共识 → 评判。<b>there be：</b>客观描述现象+利弊分析。<b>综合型：</b>图画+文字材料结合，先抓文字主旨再看图画。</div>
+</section>
+
+<!-- ============ 4 小作文体裁 ============ -->
+<section id="s4">
+<div class="sec-head"><h2>④ 小作文体裁库</h2><small>7 大体裁·语域指纹·槽位结构</small></div>
+
+<div class="lead">小作文 100 词，<b>格式 2 分 + 内容 6 分 + 语言 2 分</b>。格式错（称呼/落款/语域不对）直接扣 2–3 分；内容"要点全覆盖"就稳 8 分。</div>
+
+<table>
+<tr><th>体裁</th><th>次数</th><th>语域指纹</th><th>槽位结构</th></tr>
+<tr><td><b>回信/回复</b></td><td>~5</td><td>Dear [Name] + 热情回应 + Yours sincerely</td><td>感谢→表态+理由→建议/答复→客套收尾</td></tr>
+<tr><td><b>通知/启事</b></td><td>~4</td><td>无称呼 + 客观陈述 + 落款单位</td><td>目的+主体→职责/内容列举→条件要求→方式时间→落款</td></tr>
+<tr><td><b>建议信</b></td><td>~5</td><td>Dear Sir/Madam + 委婉建议（I'd like to suggest）</td><td>目的→建议①+理由→建议②+机制→总结论证→推动收尾</td></tr>
+<tr><td><b>邀请/申请/求职</b></td><td>~3</td><td>正式自荐 + 能力证明 + Yours faithfully</td><td>自我介绍→推荐/申请理由→具体安排→期待回复</td></tr>
+<tr><td><b>推荐信</b></td><td>~3</td><td>Dear [Name] + 客观评价 + Yours sincerely</td><td>身份+推荐对象→推荐理由（分层）→具体例证→期待</td></tr>
+<tr><td><b>备忘录/纪要</b></td><td>~2</td><td>无称呼 + 简洁记录式</td><td>事项→时间地点→要求→落款</td></tr>
+<tr><td><b>道歉/求助/辞职等</b></td><td>~1</td><td>正式+情感色彩</td><td>说明情况→表达歉意/请求→补救方案→收尾</td></tr>
+</table>
+
+<div class="warn"><b>语域红线：</b>通知不写 Dear、建议信忌命令语气（用 could/would 不用 should）、回信必须回应对方所有问题、落款单位/署名不能漏。<b>告示/会议纪要 22 年零考</b>，不用专门准备。</div>
+</section>
+
+<!-- ============ 5 小作文精讲 ============ -->
+<section id="s5">
+<div class="sec-head"><h2>⑤ 小作文整篇精讲（3 篇必背）</h2><small>逐句拆解+组装公式+背诵清单</small></div>
+
+<div class="essay">
+<h4>精讲① 通知 —— "研究助理招募"（2023 真题同型）</h4>
+<div class="meta">体裁：通知 | 98 词 | 优先级 ★★★☆☆ | 格式分：NOTICE 标题+落款</div>
+<div class="en">NOTICE
+
+In order to support the upcoming International Academic Conference,
+the Student Union is now recruiting Research Assistants.
+Candidates are expected to fulfill the following duties:
+registering participants, distributing materials and offering
+logistical support during the event.
+Applicants should be currently enrolled students with a good
+command of English and a strong sense of responsibility.
+Those who are interested can send their resumes and a brief
+self-introduction to studentunion@edu.cn before June 30.
+We look forward to your active participation.
+
+The Student Union</div>
+<h4>逐句拆解</h4>
+<table class="slot">
+<tr><th style="width:24%">句子</th><th style="width:14%">功能槽位</th><th style="width:32%">组装逻辑</th><th style="width:30%">替换弹药</th></tr>
+<tr><td>NOTICE</td><td>格式①</td><td>通知类必须有，居中大写</td><td>MEMO / ANNOUNCEMENT</td></tr>
+<tr><td>In order to support..., the Student Union is now recruiting...</td><td>目的+主体</td><td>"为了X，Y正在招募Z"——一口气交代背景和主旨</td><td>To facilitate / is seeking / is looking for</td></tr>
+<tr><td>Candidates are expected to fulfill the following duties: registering..., distributing... and offering...</td><td>职责列举</td><td>"被期待完成以下职责"——动名词三连，工整且信息密度高</td><td>are required to / will be responsible for；handling / coordinating</td></tr>
+<tr><td>Applicants should be currently enrolled students with a good command of English and a strong sense of responsibility.</td><td>条件</td><td>"申请者应当是……"——两个并列要求，一个 with 搞定</td><td>fluent in English / proficient in；responsible / reliable</td></tr>
+<tr><td>Those who are interested can send... before June 30.</td><td>报名方式</td><td>"有意者可在X日前发送……到邮箱"——时间+方式+截止日期三要素齐全</td><td>may apply via email / are welcome to submit；no later than</td></tr>
+<tr><td>We look forward to your active participation.</td><td>收尾</td><td>固定客套句，显得正式完整</td><td>Your participation will be highly appreciated.</td></tr>
+<tr><td>The Student Union</td><td>落款</td><td>通知必须有落款（单位名）</td><td>+ 日期可加分</td></tr>
+</table>
+<div class="score"><b>组装公式：</b>标题(NOTICE) → 目的+主体(In order to..., S is recruiting...) → 职责列举(duties: V-ing三连) → 条件(Applicants should be...with...and...) → 方式(send...to...before...) → 客套+落款</div>
+<div class="score"><b>得分点：</b>✅ 三要点全覆盖 ✅ 无称呼有落款 ✅ 亮点表达 a good command of / a strong sense of / look forward to ❌ 常见扣分：写成 Dear Sir 开头（体裁错）、漏截止日期、时态混乱</div>
+<div class="score"><b>背诵清单：</b>① In order to + n./v., S + is recruiting ② be expected/required to do ③ a good command of English ④ a strong sense of responsibility ⑤ send sth. to sb. before + 时间 ⑥ look forward to one's participation ⑦ currently enrolled students ⑧ logistical support</div>
+</div>
+
+<div class="essay">
+<h4>精讲② 回信 —— "回复家书展出"（2025 真题同型）</h4>
+<div class="meta">体裁：回信 | 102 词 | 优先级 ★★★★☆ | 格式分：Dear + Yours sincerely + 署名</div>
+<div class="en">Dear Professor Li,
+
+Thank you for your kind invitation to visit the Family Letter
+Exhibition and share my thoughts on it. I would be delighted
+to attend the exhibition, which not only offers a rare chance
+to appreciate our cultural heritage but also deepens my
+understanding of how letters connect generations.
+To make the event even more meaningful, I would suggest adding
+a short documentary about the history of letter-writing,
+which could help visitors grasp its social significance.
+I am looking forward to seeing you there.
+
+Yours sincerely,
+Zhang Ming</div>
+<h4>逐句拆解</h4>
+<table class="slot">
+<tr><th style="width:24%">句子</th><th style="width:14%">功能槽位</th><th style="width:32%">组装逻辑</th><th style="width:30%">替换弹药</th></tr>
+<tr><td>Dear Professor Li,</td><td>格式①</td><td>回信必须有具体称呼</td><td>Dear Sir or Madam（不知名时）</td></tr>
+<tr><td>Thank you for your kind invitation to visit...</td><td>感谢</td><td>thank sb. for sth. 经典搭配，顺便复述对方意图显得真诚</td><td>I am grateful for / I appreciate</td></tr>
+<tr><td>I would be delighted to attend..., which not only offers... but also deepens...</td><td>表态+理由</td><td>"我很乐意参加，因为它不仅……而且……"——not only...but also 是回信万能理由结构</td><td>I would be honored to；provides...as well as</td></tr>
+<tr><td>To make the event even more meaningful, I would suggest adding...</td><td>建议</td><td>"为了让活动更有意义，我建议增加……"——to do 作目的状语+suggest doing 是得分搭配</td><td>I would recommend that / It might be a good idea to</td></tr>
+<tr><td>which could help visitors grasp its social significance.</td><td>建议论证</td><td>"这能帮助参观者领会其社会意义"——which 非限定性定语从句补一句"为什么这个建议好"</td><td>better understand / appreciate / recognize</td></tr>
+<tr><td>I am looking forward to seeing you there.</td><td>收尾</td><td>固定句</td><td>see you then / meet you at the exhibition</td></tr>
+<tr><td>Yours sincerely, Zhang Ming</td><td>格式②</td><td>回信落款：敬语+署名</td><td>Yours faithfully（对 Sir/Madam）</td></tr>
+</table>
+<div class="score"><b>组装公式：</b>Dear + 称呼 → 感谢(Thank you for your kind invitation to...) → 表态+理由(I would be delighted to..., which not only...but also...) → 建议(To make it more..., I would suggest doing...) → 建议论证(which could help...) → 客套+Yours sincerely+署名</div>
+<div class="score"><b>得分点：</b>✅ 三要素全（感谢+表态+建议）✅ 建议有"建议+理由"两层 ✅ not only...but also、which 定语从句、suggest doing 三个语法亮点 ❌ 常见扣分：忘署名、建议写成命令句、表态含糊 "Maybe I can go"</div>
+<div class="score"><b>背诵清单：</b>① Thank you for your kind invitation to do ② I would be delighted/honored to do ③ not only...but also... ④ I would suggest/recommend doing ⑤ To make it more meaningful/significant ⑥ a rare chance to do ⑦ connect generations/cultural heritage ⑧ look forward to doing</div>
+</div>
+
+<div class="essay">
+<h4>精讲③ 建议信 —— "给市环保局提建议"</h4>
+<div class="meta">体裁：建议信 | 101 词 | 优先级 ★★★★☆ | 格式分：Dear Sir or Madam + Yours sincerely</div>
+<div class="en">Dear Sir or Madam,
+
+I am writing to express my concern about the recent decline in
+air quality and to offer two practical suggestions.
+First, the government could impose stricter emission standards
+on factories, which would significantly reduce industrial
+pollution at its source. Second, expanding the public
+transportation network and promoting new energy vehicles would
+encourage residents to leave their cars at home.
+Both measures are cost-effective and proven to work in other
+cities. I believe your prompt action will make a real
+difference to our living environment.
+
+Yours sincerely,
+Li Hua</div>
+<h4>逐句拆解</h4>
+<table class="slot">
+<tr><th style="width:24%">句子</th><th style="width:14%">功能槽位</th><th style="width:32%">组装逻辑</th><th style="width:30%">替换弹药</th></tr>
+<tr><td>Dear Sir or Madam,</td><td>格式①</td><td>不知对方姓名用正式称呼</td><td>To the Environmental Protection Bureau</td></tr>
+<tr><td>I am writing to express my concern about... and to offer...</td><td>目的</td><td>"我写信是为了表达对……的担忧并提出……"——I am writing to do 是应用文万能开头</td><td>I am writing to draw your attention to / to make a suggestion</td></tr>
+<tr><td>First, the government could impose stricter emission standards on factories, which would significantly reduce...</td><td>建议①+理由</td><td>"首先，政府可以对工厂实施更严格的排放标准，这将从源头减少污染"——情态动词 could 表委婉+which 从句表效果</td><td>set limits on / tighten regulations；cut down on / curb</td></tr>
+<tr><td>Second, expanding the public transportation network and promoting new energy vehicles would encourage...</td><td>建议②+机制</td><td>"其次，扩大公交网并推广新能源车将鼓励市民少开车"——动名词作主语显得客观正式</td><td>widen coverage / improve services；discourage the use of</td></tr>
+<tr><td>Both measures are cost-effective and proven to work in other cities.</td><td>总结论证</td><td>"两项措施都性价比高且已在其他城市验证有效"——一句话给两条建议"上保险"</td><td>have been tested / shown effective</td></tr>
+<tr><td>I believe your prompt action will make a real difference to...</td><td>推动收尾</td><td>"相信贵局及时行动将切实改善环境"——把建议推给对方执行</td><td>take immediate action / respond positively</td></tr>
+<tr><td>Yours sincerely, Li Hua</td><td>格式②</td><td>建议信对 Sir/Madam 用 sincerely</td><td>—</td></tr>
+</table>
+<div class="score"><b>组装公式：</b>Dear Sir or Madam → 目的(I am writing to express concern about...and offer...) → 建议①(First, S could do X, which would do Y) → 建议②(Second, doing A and doing B would encourage C) → 总结论证(Both measures are...and proven to...) → 推动收尾(I believe your action will make a difference) → Yours sincerely+署名</div>
+<div class="score"><b>得分点：</b>✅ 建议"具体+可行"（不是空泛的 "protect the environment"）✅ 每条建议带一句理由/机制 ✅ could/would 委婉语气 ❌ 常见扣分：建议太空泛、用 should 命令口吻、忘署名、两条建议写成一条</div>
+<div class="score"><b>背诵清单：</b>① I am writing to express my concern about... ② impose/set stricter standards on ③ at its source ④ encourage sb. to do/discourage the use of ⑤ cost-effective/proven to work ⑥ make a real difference to ⑦ prompt action/take measures ⑧ public transportation/new energy vehicles</div>
+</div>
+</section>
+
+<!-- ============ 6 大作文精讲 ============ -->
+<section id="s6">
+<div class="sec-head"><h2>⑥ 大作文整篇精讲（4 篇必背）</h2><small>逐段拆解+组装公式+背诵清单</small></div>
+
+<div class="essay">
+<h4>精讲④ 图画·非对话型 —— "科技与人文"</h4>
+<div class="meta">题型：一幅图 | 167 词 | 优先级 ★★★★★ | 结构：描图→寓意→对策</div>
+<div class="en">As is vividly depicted in the cartoon, an elderly man sits on
+a park bench, absorbed in reading an e-book on his phone,
+while young people nearby are similarly glued to their
+screens. The caption reads: "The digital age connects us,
+yet sometimes isolates us."
+
+The cartoonist intends to remind us that technology, despite
+its convenience, can create a paradox: the more connected we
+become online, the more isolated we may feel in real life.
+As smart devices absorb our attention, genuine human
+interaction—eye contact, conversation, shared moments—
+is quietly eroding.
+
+To address this issue, we should strike a balance between
+digital engagement and real-world presence. Schools could
+designate "screen-free" periods, and individuals ought to
+make a conscious effort to put down their phones during
+family gatherings. Only by reclaiming face-to-face
+connection can we ensure that progress in technology truly
+enriches, rather than impoverishes, our lives.</div>
+<h4>逐段拆解</h4>
+<table class="slot">
+<tr><th style="width:22%">段落</th><th style="width:30%">句子成分</th><th style="width:24%">组装逻辑</th><th style="width:24%">替换弹药</th></tr>
+<tr><td rowspan="5"><b>P1 描图段</b><br>（~55词）</td><td>描图框架 As is vividly depicted in the cartoon</td><td>万能开头，替代 "The picture shows"</td><td>As is clearly illustrated / The cartoon presents</td></tr>
+<tr><td>细节1 an elderly man sits on a park bench</td><td>谁+在哪+做什么</td><td>主语+地点状语+动作</td><td>—</td></tr>
+<tr><td>细节2 absorbed in reading an e-book on his phone</td><td>分词短语补充"怎么做的"</td><td>非谓语作伴随/方式状语</td><td>glued to / engrossed in / immersed in</td></tr>
+<tr><td>细节3 while young people nearby are similarly glued to their screens</td><td>while 引导对比，扩大画面</td><td>对比连接词+副词呼应</td><td>whereas / at the same time</td></tr>
+<tr><td>点题 The caption reads: "..."</td><td><b>必须引用图旁文字</b>，这是图画作文的"题眼"</td><td>引出作者要表达的核心观点</td><td>The caption states / says</td></tr>
+<tr><td rowspan="3"><b>P2 寓意段</b><br>（~55词）</td><td>过渡 The cartoonist intends to remind us that...</td><td>"画家意在提醒我们"——引出寓意的标准句</td><td>aims to convey / calls attention to</td></tr>
+<tr><td>核心寓意 technology can create a paradox: the more connected..., the more isolated...</td><td><b>the more...the more...</b> 结构直接点出矛盾，是高分句</td><td>paradox / dilemma / irony</td></tr>
+<tr><td>论证展开 As smart devices absorb our attention, genuine human interaction...is quietly eroding</td><td>as 引导原因+主语+is eroding 结论</td><td>因果推进+结果预言</td><td>is fading / diminishing / giving way to</td></tr>
+<tr><td rowspan="3"><b>P3 对策段</b><br>（~55词）</td><td>对策引出 To address this issue, we should strike a balance</td><td>To do 表目的+should 表建议</td><td>To tackle / cope with / resolve</td></tr>
+<tr><td>对策① Schools could designate "screen-free" periods / 对策② individuals ought to make a conscious effort to...</td><td>具体可行的社会+个人对策</td><td>情态动词+动名词/不定式</td><td>introduce / set aside；be mindful of / cultivate the habit of</td></tr>
+<tr><td>升华 Only by reclaiming...can we ensure that...enriches, rather than impoverishes</td><td><b>Only by+doing, can S do</b> 倒装+rather than 对比收尾</td><td>条件倒装+对比升华</td><td>enhances / improves / benefits our lives</td></tr>
+</table>
+<div class="score"><b>组装公式：</b>P1 描图(As is vividly depicted...+细节+while对比+The caption reads...) → P2 寓意(intends to...+the more...the more...+论证) → P3 对策(To address...+社会+个人+Only by...can we...升华)</div>
+<div class="score"><b>得分点：</b>✅ 图旁文字被引用并解读 ✅ 三段功能清晰无跑题 ✅ 语言亮点：分词短语、the more...the more...、Only by 倒装、rather than ❌ 常见扣分：只描图不升华（写成记叙文）、对策空泛、字数不足 150、时态混乱</div>
+<div class="score"><b>背诵清单：</b>① As is vividly depicted in the cartoon ② be absorbed/glued to doing ③ The caption reads/states ④ The cartoonist intends to remind us that ⑤ the more..., the more... ⑥ To address/tackle this issue ⑦ make a conscious effort to do ⑧ Only by doing..., can we... ⑨ strike a balance between A and B ⑩ enrich rather than impoverish</div>
+</div>
+
+<div class="essay">
+<h4>精讲⑤ 两幅图对比 —— "传统 vs 现代"</h4>
+<div class="meta">题型：两幅图 | 158 词 | 优先级 ★★★☆☆ | 结构：对比描写→寓意→对策</div>
+<div class="en">The two cartoons present a sharp contrast. In the first panel,
+an elderly man tends his flowers by hand in the courtyard. In
+the second, the same man lounges on a sofa watching a tablet,
+while his plants wither nearby. The caption reads: "Tradition
+fades as convenience rises."
+
+The cartoonist intends to expose a dilemma of modern life:
+convenience, though it saves us time, can quietly erode the
+habits and values that once gave our lives meaning. When
+technology replaces every chore, we risk losing not only
+skills but also the sense of purpose that comes from doing
+things ourselves.
+
+The solution is not to reject modern tools but to use them
+wisely. We should reserve time for activities that demand
+effort—gardening, cooking, reading paper books—because it is
+precisely through such "inefficient" pursuits that we keep
+our hands and minds alive. Only then can convenience serve
+us, rather than quietly replace us.</div>
+<h4>逐段拆解</h4>
+<table class="slot">
+<tr><th style="width:22%">段落</th><th style="width:30%">句子成分</th><th style="width:24%">组装逻辑</th><th style="width:24%">替换弹药</th></tr>
+<tr><td rowspan="4"><b>P1 对比描写</b><br>（~60词）</td><td>总起 The two cartoons present a sharp contrast</td><td>两图题专用开头</td><td>offer a striking comparison / show a dramatic contrast</td></tr>
+<tr><td>图1 In the first panel, an elderly man tends his flowers by hand</td><td>In the first/left panel 标明方位</td><td>方位状语+主谓宾</td><td>On the left-hand side / The left picture shows</td></tr>
+<tr><td>图2 In the second, the same man lounges on a sofa watching a tablet, while his plants wither</td><td>同一人物+动作反差，while 引出细节</td><td>the same man 强调变化（双图题加分细节）</td><td>slumps / sits idle；wither / die</td></tr>
+<tr><td>点题 The caption reads: "Tradition fades as convenience rises."</td><td>引用文字</td><td>引出核心对立</td><td>—</td></tr>
+<tr><td rowspan="3"><b>P2 寓意</b><br>（~50词）</td><td>引出 intends to expose a dilemma of modern life</td><td>expose 比 remind 更有批判性</td><td>reveal / highlight / shed light on</td></tr>
+<tr><td>核心 convenience can quietly erode the habits and values</td><td>erode=侵蚀，比 damage 更书面</td><td>动词选择体现词汇量</td><td>undermine / wear away / hollow out</td></tr>
+<tr><td>深化 we risk losing not only skills but also the sense of purpose</td><td>not only...but also + that comes from doing</td><td>递进结构+定语从句</td><td>a deeper meaning / fulfillment</td></tr>
+<tr><td rowspan="3"><b>P3 对策</b><br>（~50词）</td><td>转折对策 The solution is not to reject...but to use them wisely</td><td>not...but 结构先破后立</td><td>The key lies in / The answer is to</td></tr>
+<tr><td>具体建议 reserve time for activities that demand effort—gardening, cooking, reading paper books</td><td>破折号后举例，具体化建议</td><td>并列动名词举例</td><td>activities that require manual effort / offline pursuits</td></tr>
+<tr><td>升华 Only then can convenience serve us, rather than quietly replace us</td><td>Only then 倒装+serve/replace 对仗</td><td>条件倒装+对比升华</td><td>enrich our lives / become our servant</td></tr>
+</table>
+<div class="score"><b>组装公式：</b>P1 对比描写(present a contrast+In the first/second panel+caption) → P2 寓意(expose/reveal a dilemma+not only...but also) → P3 对策(not to reject but to use wisely+具体建议举例+Only then...升华)</div>
+<div class="score"><b>与④的差异：</b>双图必须点明"对比关系"（contrast/whereas），寓意要说清"两图关系=什么寓意"（A vs B 的取舍），对策必须有明确立场不能两头都要。</div>
+<div class="score"><b>得分点：</b>✅ 两图对比关系清晰 ✅ the same man 同一人物变化（加分细节）✅ expose/erode/not only...but also 语言亮点 ❌ 常见扣分：两图割裂无联系、寓意模糊、对策两头讨好</div>
+<div class="score"><b>背诵清单：</b>① present/offer a sharp contrast ② In the first/second panel ③ the same man ④ expose/reveal a dilemma ⑤ erode/undermine ⑥ not only...but also ⑦ The solution/key lies in ⑧ reserve time for doing ⑨ Only then can...</div>
+</div>
+
+<div class="essay">
+<h4>精讲⑥ 图表·表格/柱状 —— "养老机器人"（2025 真题同型）</h4>
+<div class="meta">题型：图表 | 172 词 | 优先级 ★★★★★（当前最重要） | 结构：数据描述→原因分析→辩证展望</div>
+<div class="en">The table above presents statistics on the use of elderly-care
+robots in a certain city from 2020 to 2025. It is evident that
+the adoption rate in nursing homes rose sharply from 12% to
+47%, while user satisfaction climbed from 68% to 89%.
+
+Several factors may account for this upward trend. To begin
+with, advances in robotics have made these devices more
+affordable and reliable. In addition, the growing elderly
+population has intensified the demand for care, and robots
+offer a cost-effective supplement to human caregivers. The
+dominance of life-assistance functions (55%) suggests that
+families primarily value robots for practical support.
+
+Admittedly, concerns remain about emotional companionship,
+which accounts for only 15% of usage. Nevertheless, as
+technology continues to evolve, we can expect these machines
+to play an increasingly vital role in caring for our aging
+society.</div>
+<h4>逐段拆解</h4>
+<table class="slot">
+<tr><th style="width:22%">段落</th><th style="width:30%">句子成分</th><th style="width:24%">组装逻辑</th><th style="width:24%">替换弹药</th></tr>
+<tr><td rowspan="4"><b>P1 数据描述</b><br>（~50词）</td><td>框架 The table above presents statistics on...</td><td>图表作文专用开头</td><td>The chart/graph illustrates / provides data on</td></tr>
+<tr><td>数据句1 the adoption rate...rose sharply from 12% to 47%</td><td><b>动词+幅度副词+from...to...</b> 标准数据句</td><td>数据动词按幅度选词</td><td>climbed / surged / increased dramatically</td></tr>
+<tr><td>数据句2 while user satisfaction climbed from 68% to 89%</td><td>while 连接第二组数据，避免重复</td><td>并列连接+数据并列</td><td>meanwhile / at the same time</td></tr>
+<tr><td>—</td><td>It is evident that...</td><td>引出数据趋势判断</td><td>It can be observed that / The data reveals that</td></tr>
+<tr><td rowspan="4"><b>P2 原因分析</b><br>（~65词）</td><td>过渡 Several factors may account for this upward trend</td><td>"若干因素可解释这一上升趋势"——引出原因段</td><td>contribute to / explain</td></tr>
+<tr><td>原因① To begin with, advances in robotics have made these devices more affordable</td><td>To begin with 分层+have made 宾补</td><td>分层递进+现在完成时</td><td>First of all / For one thing；rendered...more accessible</td></tr>
+<tr><td>原因② In addition, the growing elderly population has intensified the demand</td><td>In addition+has intensified 引出第二层</td><td>递进连接+动词精准</td><td>Furthermore / What's more；boosted / fueled</td></tr>
+<tr><td>数据深挖 The dominance of life-assistance functions (55%) suggests that...</td><td><b>回扣数据细节</b>，说明你读懂了图表</td><td>数据引用+推论动词</td><td>indicates / demonstrates / reveals</td></tr>
+<tr><td rowspan="3"><b>P3 辩证展望</b><br>（~55词）</td><td>让步 Admittedly, concerns remain about emotional companionship</td><td>Admittedly 让步，承认数据暴露的问题</td><td>It is true that / While it is encouraging that</td></tr>
+<tr><td>转折 Nevertheless, as technology continues to evolve</td><td>Nevertheless+as 引出展望</td><td>转折连接+时间状语</td><td>However / Even so</td></tr>
+<tr><td>升华 we can expect these machines to play an increasingly vital role</td><td>expect...to do+increasingly vital role</td><td>展望句式+形容词递进</td><td>an indispensable part in / a greater role in</td></tr>
+</table>
+<div class="score"><b>组装公式：</b>P1 数据描述(presents statistics+rose from X to Y+while climbed) → P2 原因分析(Several factors account for...+To begin with+In addition+数据深挖句) → P3 辩证展望(Admittedly让步+Nevertheless转折+we can expect...升华)</div>
+<div class="score"><b>图表 vs 图画关键差异：</b>第一段精确引用数据（数字必须写对）→ 第二段分析原因（至少 2 层）→ 第三段辩证看待+展望（Admittedly...Nevertheless...）。语言重点：数据动词（rose/accounted for/surged）。易错点：数据抄错、单位漏写、趋势判断反。</div>
+<div class="score"><b>得分点：</b>✅ 数据引用精确 ✅ 原因分析分层（To begin with/In addition）✅ 数据深挖句回扣细节（55%/15%）✅ Admittedly...Nevertheless 辩证结构 ❌ 常见扣分：只描述不分析、原因单一、数据抄错、无升华</div>
+<div class="score"><b>背诵清单：</b>① The table/chart presents statistics on ② rose/climbed/surged from X% to Y% ③ accounted for/made up X% ④ Several factors account for this trend ⑤ To begin with/In addition/What's more ⑥ suggests/indicates that ⑦ Admittedly...Nevertheless... ⑧ play an increasingly vital role ⑨ a cost-effective supplement to ⑩ as technology continues to evolve</div>
+</div>
+
+<div class="essay">
+<h4>精讲⑦ 图+表混合 —— "数字文物"（2024 真题同型）</h4>
+<div class="meta">题型：图+表 | 178 词 | 优先级 ★★★★☆ | 结构：双素材描述→整合分析→意义展望</div>
+<div class="en">The cartoon depicts a young visitor in a museum, photographing
+a bronze artifact while her phone displays an augmented-
+reality restoration interface. Beside it, a bar chart shows
+that digital-heritage visits soared from 0.8 million in 2020
+to 4.2 million in 2025. The caption reads: "Technology brings
+culture closer."
+
+The two pieces of information reinforce each other: the
+cartoon illustrates how technology makes artifacts come alive
+for younger generations, while the chart quantifies the
+profound impact of this trend. Together they reveal that
+digital innovation is not replacing traditional culture but
+expanding its reach—turning once-elusive heritage into an
+accessible, interactive experience.
+
+This development carries significant implications. On the
+one hand, it democratizes cultural resources, allowing people
+who cannot visit museums in person to engage with them
+virtually. On the other hand, we must ensure that
+digitization enhances rather than trivializes cultural
+artifacts. If guided properly, technology can serve as a
+bridge connecting the past with the future, making our
+shared heritage more vibrant than ever.</div>
+<h4>逐段拆解</h4>
+<table class="slot">
+<tr><th style="width:22%">段落</th><th style="width:30%">句子成分</th><th style="width:24%">组装逻辑</th><th style="width:24%">替换弹药</th></tr>
+<tr><td rowspan="4"><b>P1 双素材描述</b><br>（~70词）</td><td>图画部分 The cartoon depicts a young visitor..., photographing..., while her phone displays...</td><td>现在分词+while 从句压缩画面信息</td><td>portrays / illustrates / shows</td></tr>
+<tr><td>图表部分 Beside it, a bar chart shows that digital-heritage visits soared from...to...</td><td>Beside it 衔接+shows that 从句嵌数据</td><td>图表数据嵌入从句</td><td>the chart indicates/reveals that</td></tr>
+<tr><td>点题 The caption reads: "Technology brings culture closer."</td><td>引用文字</td><td>引出核心观点</td><td>—</td></tr>
+<tr><td>—</td><td>—</td><td>两素材各占一部分，缺一不可</td><td>—</td></tr>
+<tr><td rowspan="4"><b>P2 整合分析</b><br>（~55词）</td><td>整合句 The two pieces of information reinforce each other</td><td><b>"两则信息相互印证"——混合题的灵魂句</b></td><td>complement each other / corroborate</td></tr>
+<tr><td>分工说明 the cartoon illustrates how..., while the chart quantifies...</td><td><b>分工明确</b>：图画=质性说明，图表=量化证明</td><td>illustrates...whereas the chart measures...</td><td>demonstrates...whereas</td></tr>
+<tr><td>总结论 Together they reveal that...is not replacing...but expanding</td><td>not...but 结构+Together they 收束</td><td>先破后立+双主语收束</td><td>Together, they suggest that</td></tr>
+<tr><td>具体化 turning once-elusive heritage into an accessible, interactive experience</td><td>现在分词作结果状语</td><td>现在分词补充说明</td><td>making...into...</td></tr>
+<tr><td rowspan="4"><b>P3 意义展望</b><br>（~55词）</td><td>过渡 This development carries significant implications</td><td>"这一发展意义重大"——引出深层分析</td><td>has profound significance / far-reaching implications</td></tr>
+<tr><td>利弊① On the one hand, it democratizes cultural resources</td><td>On the one hand...On the other hand...</td><td>利弊分述结构</td><td>makes cultural resources accessible to all</td></tr>
+<tr><td>利弊② On the other hand, we must ensure that digitization enhances rather than trivializes</td><td>On the other hand+must ensure 表警示</td><td>转折+情态动词表必要性</td><td>we should be careful that...does not undermine</td></tr>
+<tr><td>升华 technology can serve as a bridge connecting the past with the future</td><td>bridge connecting A with B 比喻升华</td><td>比喻+连接+展望</td><td>a link between / a gateway to</td></tr>
+</table>
+<div class="score"><b>组装公式：</b>P1 双素材描述(cartoon depicts...+chart shows that...+caption) → P2 整合分析(reinforce each other+cartoon illustrates...while chart quantifies...+Together they reveal not...but...) → P3 意义展望(carries significant implications+On the one hand...On the other hand...+serve as a bridge升华)</div>
+<div class="score"><b>与单题差异：</b>混合题必须两种素材都写且各占一部分；第二段必须整合——说明图表如何互相印证（reinforce/complement each other）；语言标志词：reinforce each other/corroborate。易错点：只写图不写表（或反之）、两素材割裂无联系。</div>
+<div class="score"><b>得分点：</b>✅ 双素材完整描述 ✅ 整合句 reinforce each other（灵魂句）✅ 分工明确 illustrates...quantifies ✅ On the one hand...On the other hand 利弊结构 ✅ serve as a bridge 升华 ❌ 常见扣分：只写一种素材、两素材割裂、无整合分析</div>
+<div class="score"><b>背诵清单：</b>① The cartoon depicts..., while the chart shows that... ② The two pieces of information reinforce/complement each other ③ the cartoon illustrates...while the chart quantifies... ④ Together they reveal that...is not...but... ⑤ carries significant/profound implications ⑥ On the one hand...On the other hand... ⑦ democratizes cultural resources ⑧ enhances rather than trivializes ⑨ serve as a bridge connecting A with B ⑩ more vibrant than ever</div>
+</div>
+</section>
+
+<!-- ============ 7 方法论体系 ============ -->
+<section id="s7">
+<div class="sec-head"><h2>⑦ 方法论体系（6 家模板拆解）</h2><small>李云/AI归来/孙笑飞/周思成/泪眼汪汪/王晶婷</small></div>
+
+<div class="lead">市面上主流写作模板体系虽多，但底层逻辑高度一致——<b>都是"骨架+弹药+升华"三层结构</b>。以下是各家体系的核心机制提炼与原创整合。</div>
+
+<h3>六家体系核心机制对比</h3>
+<table>
+<tr><th>体系</th><th>核心贡献</th><th>可借鉴点</th><th>需警惕</th></tr>
+<tr><td><b>李云</b></td><td>信息压缩术（五信息点骨架）+ 四层句库 + 八体裁槽位</td><td>"一图→一句"的描述公式；图表四层句库；语域指纹路由</td><td>原句背出来会被阅卷老师认出，必须换血</td></tr>
+<tr><td><b>27AI归来</b></td><td>真题题目汇总 + 主题词库 + 双图表样题</td><td>历年主题词分类（科技/养老/环保/教育/消费/文化）；双图表整合大纲</td><td>模板句偏书面，需口语化调整</td></tr>
+<tr><td><b>孙笑飞</b></td><td>传统模板体系 + 重点词汇表</td><td>经典三段式框架；高频词汇替换表</td><td>句式较老，语言亮点不足</td></tr>
+<tr><td><b>周思成</b></td><td>写作讲义（英一英二通用）</td><td>题型判断逻辑；审题三步法</td><td>讲义偏理论，缺范文示范</td></tr>
+<tr><td><b>泪眼汪汪</b></td><td>英一英二模板全套</td><td>小作文体裁细分；格式规范</td><td>模板句较模板化</td></tr>
+<tr><td><b>王晶婷</b></td><td>高分写作技巧+个性化模板</td><td>"个性化"概念——避免千篇一律</td><td>技巧性强但需大量练习</td></tr>
+</table>
+
+<h3>原创整合方法论（脱胎换骨）</h3>
+<div class="score"><b>大作文通用骨架（适配所有题型）：</b>
+P1 素材描述（图画→五信息点压缩；图表→数据引用+趋势判断；图+表→双素材各半）
+P2 核心分析（图画→寓意+the more...the more...；图表→原因分层+数据深挖；混合→整合印证）
+P3 评价升华（对策/展望/Only by...can we.../serve as a bridge）</div>
+
+<div class="score"><b>小作文通用骨架（适配所有体裁）：</b>
+格式（称呼/标题/落款）→ 目的句（I am writing to.../Thank you for...）→ 内容要点（按题目要求逐条覆盖）→ 收尾客套（look forward to/Yours sincerely）</div>
+
+<div class="warn"><b>终极原则：</b>模板负责不丢分，原创负责不雷同。骨架背熟，弹药换血，升华原创。阅卷老师一天看几千篇，背出来的"神仙模板"反而扣印象分；骨架+新内容的作文既保底又有印象分。</div>
+</section>
+
+<!-- ============ 8 词库句型 ============ -->
+<section id="s8">
+<div class="sec-head"><h2>⑧ 主题词库与高分句型</h2><small>按真题命中率排序</small></div>
+
+<h3>主题词弹药库（按近年命中率）</h3>
+<table>
+<tr><th>主题域</th><th>高频词/短语</th><th>真题年份</th></tr>
+<tr><td><b>科技与创新</b></td><td>technological innovation / digital transformation / artificial intelligence / automation / smart devices</td><td>2018/2024/2025/2026</td></tr>
+<tr><td><b>养老与社会</b></td><td>aging population / elderly care / retirement / social security / pension</td><td>2025/2026</td></tr>
+<tr><td><b>环保与可持续</b></td><td>sustainable development / carbon footprint / renewable energy / environmental protection / ecological balance</td><td>2024/2025</td></tr>
+<tr><td><b>教育与学习</b></td><td>lifelong learning / quality education / educational reform / critical thinking / vocational training</td><td>2018/2021</td></tr>
+<tr><td><b>文化与传承</b></td><td>cultural heritage / cultural diversity / traditional culture / cultural exchange / intangible cultural heritage</td><td>2002/2010/2023/2024/2026</td></tr>
+<tr><td><b>消费与经济</b></td><td>consumer spending / durable goods / living standards / economic growth / income inequality</td><td>2025</td></tr>
+<tr><td><b>网络与数字</b></td><td>digital age / social media / online learning / information overload / screen time</td><td>2009/2015/2024/2026</td></tr>
+<tr><td><b>健康与生活</b></td><td>physical fitness / mental health / work-life balance / healthy lifestyle / stress management</td><td>2014/2020</td></tr>
+</table>
+
+<h3>高分句型库（按功能分类）</h3>
+<table>
+<tr><th>功能</th><th>句型</th><th>适用场景</th></tr>
+<tr><td><b>数据描述</b></td><td>rose sharply from X to Y / accounted for X% / surged/climbed/plummeted</td><td>图表作文 P1</td></tr>
+<tr><td><b>原因分析</b></td><td>Several factors account for... / To begin with... / In addition... / What's more...</td><td>图表/图画 P2</td></tr>
+<tr><td><b>对比转折</b></td><td>while / whereas / on the one hand...on the other hand / Admittedly...Nevertheless...</td><td>双图/混合/辩证段</td></tr>
+<tr><td><b>建议对策</b></td><td>we should / could / ought to / it is advisable to / measures should be taken to</td><td>对策段</td></tr>
+<tr><td><b>升华收尾</b></td><td>Only by...can we... / It is high time that... / serve as a bridge / play an increasingly vital role</td><td>结尾段</td></tr>
+<tr><td><b>小作文框架</b></td><td>I am writing to... / Thank you for... / I would suggest... / I believe your action will make a difference</td><td>应用文通用</td></tr>
+</table>
+</section>
+
+<!-- ============ 9 训练路径 ============ -->
+<section id="s9">
+<div class="sec-head"><h2>⑨ 训练路径</h2><small>按投入产出排序</small></div>
+
+<div class="steps">
+<div class="step"><div class="n">①</div><p><b>题型识别训练（每天 1 题）</b>拿真题题目判断题型（图画/图表/图+表/小作文体裁），选对应骨架。先建立"看到题目→知道用哪套公式"的条件反射。</p></div>
+<div class="step"><div class="n">②</div><p><b>骨架默写（每周 3 篇）</b>合上书默写 7 篇必背作文的骨架句（每段第 1 句），5 分钟/篇。骨架是结构分的来源。</p></div>
+<div class="step"><div class="n">③</div><p><b>整篇仿写（每周 2 篇）</b>看题→口述套用→写出来→对照范文改。重点练"弹药换血"——同一骨架换不同内容。</p></div>
+<div class="step"><div class="n">④</div><p><b>真题限时（考前 2 个月）</b>每周 1 套完整写作（小作文 15 分钟+大作文 30 分钟），训练时间分配和卷面规范。</p></div>
+<div class="step"><div class="n">⑤</div><p><b>词库回炉（考前 1 个月）</b>主题词库+高分句型库每天过一遍，把"能用"变成"条件反射"。</p></div>
+</div>
+
+<div class="tip"><b>配套资料：</b>详细拆解 <code>规律/09_必背作文精讲.md</code>（逐句拆解表+变式训练）、方法论 <code>规律/05_作文方法论·李云体系拆解与原创模板.md</code>、范文弹药库 <code>作文/写作真题40篇.md</code>+<code>作文/模板汇总/</code>（30+ 份模板）、真题题目 <code>真题/英语一/YYYY_真题.md</code> Section III。本页为图表版速查，做题前扫一遍公式，写完对照检查。</div>
+</section>
+
+</div>
+</body>
+</html>
